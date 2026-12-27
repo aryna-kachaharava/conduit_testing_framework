@@ -71,4 +71,6 @@ export default defineConfig({
   //   url: 'http://localhost:3000',
   //   reuseExistingServer: !process.env.CI,
   // },
+  // BUG-03: Different users receive the same auth token under parallel registration
+  workers: 1,
 });

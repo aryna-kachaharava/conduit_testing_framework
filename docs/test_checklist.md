@@ -16,15 +16,15 @@
 | :----- | :----------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------ | :------- | :---- |
 | API-01 | User registration (`POST /users`)                                  | Status `201 Created`; response contains `user` object with `email`, `username`, and `token`             | P1       | API   |
 | API-02 | User login (`POST /users/login`)                                   | Status `200 OK`; response contains `user` object with a valid `token`                                   | P1       | API   |
-| API-03 | Login with invalid password (`POST /users/login`)                  | Error status _(verify exact code manually)_; error message `credentials invalid`                        | P1       | API   |
-| API-04 | Registration with empty required field (`POST /users`)             | Status `422 Unprocessable Entity` _(verify exact code manually)_; validation error in response          | P2       | API   |
+| API-03 | Login with invalid password (`POST /users/login`)                  | Error status ; error message `credentials invalid`                                                      | P1       | API   |
+| API-04 | Registration with empty required field (`POST /users`)             | Status `422 Unprocessable Entity` ; validation error in response                                        | P2       | API   |
 | API-05 | Create article (`POST /articles`)                                  | Status `201 Created`; response contains `article` with `slug`, `title`, `description`, `body`, `author` | P1       | API   |
 | API-06 | Update own article (`PUT /articles/{slug}`)                        | Status `200 OK`; updated fields and `updatedAt` returned                                                | P1       | API   |
 | API-07 | Delete own article (`DELETE /articles/{slug}`)                     | Status `204 No Content`; subsequent `GET /articles/{slug}` returns `404 Not Found`                      | P1       | API   |
 | API-08 | Add and delete comment (`POST`/`DELETE /articles/{slug}/comments`) | `POST` returns `201 Created` with comment `id`; `DELETE .../comments/{id}` returns `204 No Content`     | P1       | API   |
-| API-09 | Create article without token (`POST /articles`)                    | Status `401 Unauthorized` _(verify exact code manually)_                                                | P1       | API   |
-| API-10 | Create article with empty title (`POST /articles`)                 | Status `422 Unprocessable Entity` _(verify exact code manually)_; validation error in response          | P2       | API   |
-| API-11 | Update another user's article (`PUT /articles/{other-slug}`)       | Status `403 Forbidden` _(verify exact code manually)_                                                   | P1       | API   |
+| API-09 | Create article without token (`POST /articles`)                    | Status `401 Unauthorized`                                                                               | P1       | API   |
+| API-10 | Create article with empty title (`POST /articles`)                 | Status `422 Unprocessable Entity`; validation error in response                                         | P2       | API   |
+| API-11 | Update another user's article (`PUT /articles/{other-slug}`)       | Status `403 Forbidden`                                                                                  | P1       | API   |
 | API-12 | Get non-existent article (`GET /articles/non-existent-slug-12345`) | Status `404 Not Found`                                                                                  | P2       | API   |
 
 ### UI Checks (10)
