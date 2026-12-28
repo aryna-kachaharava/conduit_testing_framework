@@ -10,11 +10,13 @@ test('MOCK-01 | Empty global feed', async ({ page }) => {
   await page.goto('/');
   await expect(page.getByText('No articles are here... yet.')).toBeVisible();
 });
+
 test('MOCK-02 | Tags endpoint returns 500', async ({ page }) => {
   await page.route('**/api/tags', (route) => route.fulfill({ status: 500 }));
   await page.goto('/');
   await expect(page.locator('.article-preview').first()).toBeVisible();
 });
+
 test('MOCK-03 | Double click sends one POST', async ({ authPage }) => {
   test.fail(true, 'BUG-04, docs/bug_reports.md');
   let postCount = 0;
