@@ -5,7 +5,7 @@ import playwright from 'eslint-plugin-playwright';
 import prettier from 'eslint-config-prettier';
 
 export default defineConfig(
-  { ignores: ['playwright-report/', 'test-results/'] },
+  { ignores: ['playwright-report/', 'test-results/', 'allure-results/', 'allure-report/'] },
   js.configs.recommended,
   tseslint.configs.recommended,
   {

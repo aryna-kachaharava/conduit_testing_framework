@@ -1,7 +1,0 @@
-{
-  "id": "71b8738da2805d7c79cceaeaa13c4b3f.259864bbb84e0941359ea9e4c0db04ac",
-  "fullName": "api/auth.spec.ts › API-04 | Registration with empty required field",
-  "name": "API-04 | Registration with empty required field",
-  "status": "passed",
-  "testResultsByEnv": { "default": "ffa21ecbe4836faa090ec647c8fbca65" }
-}

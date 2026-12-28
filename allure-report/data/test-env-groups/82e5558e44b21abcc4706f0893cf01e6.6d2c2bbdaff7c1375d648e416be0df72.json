@@ -1,7 +1,0 @@
-{
-  "id": "82e5558e44b21abcc4706f0893cf01e6.6d2c2bbdaff7c1375d648e416be0df72",
-  "fullName": "ui/mock.spec.ts › MOCK-02 | Tags endpoint returns 500",
-  "name": "MOCK-02 | Tags endpoint returns 500",
-  "status": "passed",
-  "testResultsByEnv": { "default": "30c17ef333f0efc0f09de1245bdb2f08" }
-}

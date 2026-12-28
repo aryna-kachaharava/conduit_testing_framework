@@ -1,7 +1,0 @@
-{
-  "id": "c2a123e04d47d4c3da922d79a2bbf59c.259864bbb84e0941359ea9e4c0db04ac",
-  "fullName": "api/articles.spec.ts › API-09 | Create article without token",
-  "name": "API-09 | Create article without token",
-  "status": "passed",
-  "testResultsByEnv": { "default": "da8236329160e12e847bd6325d9c411b" }
-}
