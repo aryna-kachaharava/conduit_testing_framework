@@ -20,6 +20,10 @@ jobs:
         run: npm ci
       - name: Install Playwright Browsers
         run: npx playwright install --with-deps
+      - name: Run linter
+        run: npm run lint
+      - name: Run type checker
+        run: npm run typecheck
       - name: Run Playwright tests
         run: npx playwright test
       - uses: actions/upload-artifact@v4

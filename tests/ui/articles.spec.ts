@@ -31,7 +31,7 @@ test('UI-05 | Edit own article', async ({ authPage, authRequest }) => {
   await editorPage.titleInput.fill(newTitle);
   await editorPage.publishButton.click();
 
-  await expect(articlePage.title).toBeVisible();
+  await expect(articlePage.title).toHaveText(newTitle);
 });
 
 test('UI-06 | Delete own article', async ({ authPage, authRequest }) => {
