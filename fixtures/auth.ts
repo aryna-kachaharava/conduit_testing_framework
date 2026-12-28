@@ -7,13 +7,17 @@ type Fixtures = {
 };
 
 export const test = base.extend<Fixtures>({
-  user: async ({ request }, use) => {
-    const user = await registerUser(request);
+  user: async ({ playwright }, use) => {
+    const api = await playwright.request.newContext({
+     baseURL: process.env.API_URL,
+    });
+    const user = await registerUser(api);
+    await api.dispose();
     await use(user);
   },
   authRequest: async ({ playwright, baseURL, user }, use) => {
     const context = await playwright.request.newContext({
-      baseURL,
+      baseURL: process.env.API_URL,
       extraHTTPHeaders: { Authorization: `Token ${user.token}` },
     });
     await use(context);
