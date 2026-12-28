@@ -51,11 +51,37 @@ test('UI-07 | Add and delete comment', async ({ authPage, authRequest }) => {
   const articlePage = new ArticlePage(authPage);
 
   await articlePage.open(article.slug);
-    const comment = faker.lorem.sentence();
-    await articlePage.commentInput.fill(comment);
-    await articlePage.postCommentButton.click();
-    await expect(articlePage.comments).toContainText(comment);
-    
-    await articlePage.deleteCommentButton.click();
-    await expect(articlePage.comments).toHaveCount(0);
+  const comment = faker.lorem.sentence();
+  await articlePage.commentInput.fill(comment);
+  await articlePage.postCommentButton.click();
+  await expect(articlePage.comments).toContainText(comment);
+
+  await articlePage.deleteCommentButton.click();
+  await expect(articlePage.comments).toHaveCount(0);
+});
+
+test('UI-09 | Non-existent article shows "not found"', async ({ page }) => {
+  test.fail(true, 'BUG-01, docs/bug_reports.md');
+  const articlePage = new ArticlePage(page);
+
+  await articlePage.open('non-existent-slug-12345');
+
+  await expect(page.getByText('Article not found')).toBeVisible();
+});
+
+test('UI-10 | Article with special characters title opens', async ({ authPage, authRequest }) => {
+  test.fail(true, 'BUG-02, docs/bug_reports.md');
+  const title = '$$$$$$$$$$';
+
+  const response = await authRequest.post('articles', {
+    data: { article: { ...newArticle(), title } },
+  });
+  expect(response.status()).toBe(201);
+  const { article } = await response.json();
+  console.log(article.slug);
+
+  const articlePage = new ArticlePage(authPage);
+  await articlePage.open(article.slug);
+
+  await expect(articlePage.title).toHaveText(title);
 });

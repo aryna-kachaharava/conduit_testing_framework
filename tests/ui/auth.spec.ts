@@ -1,4 +1,5 @@
 import { test, expect } from '../../fixtures/auth';
+import { EditorPage } from '../../pages/EditorPage';
 import { LoginPage } from '../../pages/LoginPage';
 import { RegisterPage } from '../../pages/RegisterPage';
 import { newUser } from '../../utils/user';
@@ -37,4 +38,12 @@ test('UI-03	| UI-03	User logout', async ({ page, user }) => {
 
   await expect(loginPage.header.signInLink).toBeVisible();
   await expect(loginPage.header.userLink(user.username)).toBeHidden();
+});
+
+test('UI-08 | Guest cannot access editor', async ({ page }) => {
+  const editorPage = new EditorPage(page);
+  await editorPage.open();
+  await expect(page).toHaveURL('/login');
+  const loginPage = new LoginPage(page);
+  await expect(loginPage.signInButton).toBeVisible();
 });
