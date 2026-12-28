@@ -11,18 +11,44 @@ TypeScript, Playwright Test, zod, Faker, dotenv, ESLint, Prettier, GitHub Action
 
 ## How to run
 
-Requires Node.js 24.
+First clone the repository and create the `.env` file:
 
 ```bash
 git clone https://github.com/aryna-kachaharava/conduit_testing_framework.git
 cd conduit_testing_framework
+cp .env.example .env
+```
+
+### Locally
+
+Requires Node.js 24.
+
+```bash
 npm ci
 npx playwright install
-cp .env.example .env
 npm test
 ```
 
-Other commands: `npm run lint`, `npm run typecheck`, `npm run format`, `npx playwright show-report`.
+### In Docker
+
+Requires Docker. Node.js and browsers are already in the image.
+
+```bash
+docker build -t conduit-tests .
+docker run --rm --ipc=host --env-file .env conduit-tests
+```
+
+### Reports
+
+After a local run:
+
+```bash
+npx playwright show-report
+npx allure generate ./allure-results
+npx allure open ./allure-report
+```
+
+Other commands: `npm run lint`, `npm run typecheck`, `npm run format`.
 
 ## Test coverage
 
@@ -60,6 +86,6 @@ Other commands: `npm run lint`, `npm run typecheck`, `npm run format`, `npx play
 | BUG-03 | Same token issued to different users           |
 
 Details:
-![BUG-01](screenshots/bug-01.png)
-![BUG-02, step 1](screenshots/bug-02.1.png)
-![BUG-02, step 2](screenshots/bug-02.2.png)
+![BUG-01](docs/screenshots/bug-01.png)
+![BUG-02, step 1](docs/screenshots/bug-02.1.png)
+![BUG-02, step 2](docs/screenshots/bug-02.2.png)
