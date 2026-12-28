@@ -1,0 +1,237 @@
+{
+  "uuid": "fa325f11-0fb0-4c53-b4cd-d598cb29b45c",
+  "name": "API-05 | Create article",
+  "historyId": "46886553808701113cb31e63fc369f29:259864bbb84e0941359ea9e4c0db04ac",
+  "status": "passed",
+  "statusDetails": {},
+  "stage": "finished",
+  "steps": [
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create request context",
+              "start": 1798463338995,
+              "uuid": "8bffc002-6cac-4e95-9196-ebec30129270",
+              "stop": 1798463338998
+            },
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "POST",
+              "start": 1798463339004,
+              "uuid": "9cc7aae0-b2d1-47a5-b023-6e356669d242",
+              "stop": 1798463339251
+            },
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Expect \"toBe\"",
+              "start": 1798463339259,
+              "uuid": "a79a53d4-1504-4248-866e-a0d145646523",
+              "stop": 1798463339259
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"user\"",
+          "start": 1798463338994,
+          "uuid": "eb3bec66-fa2b-4d0b-b596-94fe911c1045",
+          "stop": 1798463339345
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create request context",
+              "start": 1798463339346,
+              "uuid": "e01ad93e-a972-4d61-87c2-df3a60a7cc6d",
+              "stop": 1798463339348
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"authRequest\"",
+          "start": 1798463339345,
+          "uuid": "7d65fa2c-371c-466f-99cc-fef5153536fa",
+          "stop": 1798463339349
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "Before Hooks",
+      "start": 1798463338991,
+      "uuid": "8e85b272-9f15-4fc7-9cb2-28c19a04765b",
+      "stop": 1798463339349
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798463339352,
+      "name": "POST",
+      "uuid": "8872e95c-6c32-492b-b91d-4391bc505cd2",
+      "stop": 1798463339498
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798463339500,
+      "name": "Expect \"toBe\"",
+      "uuid": "1f6aff9d-f7c0-4369-bde4-48c14b1b55f9",
+      "stop": 1798463339509
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798463339507,
+      "name": "Expect \"toBe\"",
+      "uuid": "5b122bc6-0a80-4e56-acb0-19bee059cab6",
+      "stop": 1798463339517
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798463339508,
+      "name": "Expect \"toBe\"",
+      "uuid": "a1cae46e-e395-416e-bb48-38f784d741b8",
+      "stop": 1798463339517
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798463339508,
+      "name": "Expect \"toBe\"",
+      "uuid": "7abb3ddf-4782-4d77-9335-878da226dd5a",
+      "stop": 1798463339518
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798463339509,
+      "name": "Expect \"toBe\"",
+      "uuid": "adbd96c3-b4b2-447f-a4ba-c94093ffa089",
+      "stop": 1798463339518
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798463339509,
+      "name": "Expect \"toEqual\"",
+      "uuid": "f22be32a-0c4c-472e-921f-644bd69fc118",
+      "stop": 1798463339510
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"authRequest\"",
+          "start": 1798463339511,
+          "uuid": "34e55edd-f326-4f91-9848-b829c4f6d40d",
+          "stop": 1798463339529
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"user\"",
+          "start": 1798463339529,
+          "uuid": "f483e422-858f-4da9-ae86-458674165bfc",
+          "stop": 1798463339529
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "After Hooks",
+      "start": 1798463339510,
+      "uuid": "82e36a81-b078-4557-b399-000cc9f0964d",
+      "stop": 1798463339532
+    }
+  ],
+  "attachments": [],
+  "parameters": [{ "name": "Project", "value": "api" }],
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "conduit.articles.spec.ts" },
+    { "name": "_fallbackTestCaseId", "value": "527057ebe8c00084f3bf66423481ddb8" },
+    { "name": "titlePath", "value": " > api > api\\articles.spec.ts" },
+    { "name": "host", "value": "DESKTOP-D3FL62O" },
+    { "name": "thread", "value": "pid-25276-worker-0" },
+    { "name": "parentSuite", "value": "api" },
+    { "name": "suite", "value": "api\\articles.spec.ts" }
+  ],
+  "links": [],
+  "start": 1798463338975,
+  "testCaseId": "46886553808701113cb31e63fc369f29",
+  "fullName": "api/articles.spec.ts › API-05 | Create article",
+  "titlePath": ["conduit", "articles.spec.ts"],
+  "stop": 1798463339509
+}

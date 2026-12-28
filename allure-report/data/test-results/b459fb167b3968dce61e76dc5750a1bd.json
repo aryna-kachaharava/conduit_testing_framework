@@ -1,0 +1,200 @@
+{
+  "id": "b459fb167b3968dce61e76dc5750a1bd",
+  "name": "MOCK-01 | Empty global feed",
+  "start": 1798463370020,
+  "stop": 1798463370694,
+  "duration": 674,
+  "status": "passed",
+  "fullName": "ui/mock.spec.ts › MOCK-01 | Empty global feed",
+  "retryHash": "5fa61693951c00d30822f439e7786a0b.6d2c2bbdaff7c1375d648e416be0df72",
+  "testCaseHash": "5fa61693951c00d30822f439e7786a0b",
+  "parametersHash": "6d2c2bbdaff7c1375d648e416be0df72",
+  "environmentHash": null,
+  "flaky": false,
+  "muted": false,
+  "known": false,
+  "isRetry": false,
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "conduit.mock.spec.ts" },
+    { "name": "titlePath", "value": " > ui > ui\\mock.spec.ts" },
+    { "name": "host", "value": "DESKTOP-D3FL62O" },
+    { "name": "thread", "value": "pid-25276-worker-0" },
+    { "name": "parentSuite", "value": "ui" },
+    { "name": "suite", "value": "ui\\mock.spec.ts" }
+  ],
+  "groupedLabels": {
+    "language": ["javascript"],
+    "framework": ["playwright"],
+    "package": ["conduit.mock.spec.ts"],
+    "titlePath": [" > ui > ui\\mock.spec.ts"],
+    "host": ["DESKTOP-D3FL62O"],
+    "thread": ["pid-25276-worker-0"],
+    "parentSuite": ["ui"],
+    "suite": ["ui\\mock.spec.ts"]
+  },
+  "parameters": [
+    { "name": "Project", "value": "ui", "hidden": false, "excluded": false, "masked": false }
+  ],
+  "links": [],
+  "steps": [
+    {
+      "stepId": "90db8f594693ab5bb3599d8b3de1a23c",
+      "name": "Before Hooks",
+      "status": "passed",
+      "steps": [
+        {
+          "stepId": "69e5acaed72122cc82f99a5a24067bbf",
+          "name": "Fixture \"context\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "a03fab4c622081a1bfe32caceaf0b9de",
+              "name": "Create context",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463370024,
+              "stop": 1798463370030,
+              "duration": 6,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1798463370023,
+          "stop": 1798463370034,
+          "duration": 11,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "3b8b92c39b594e3bc1975cd32552da02",
+          "name": "Fixture \"page\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "b77a67141f4f97c68cd4b9aa2dfa4e31",
+              "name": "Create page",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463370035,
+              "stop": 1798463370135,
+              "duration": 100,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1798463370034,
+          "stop": 1798463370135,
+          "duration": 101,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        }
+      ],
+      "parameters": [],
+      "start": 1798463370022,
+      "stop": 1798463370135,
+      "duration": 113,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "8161a2270180f26440cbb124e66479ec",
+      "name": "Navigate",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463370144,
+      "stop": 1798463370641,
+      "duration": 497,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "6c1c07ddd07004366a039f91a83227ff",
+      "name": "Expect \"toBeVisible\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463370642,
+      "stop": 1798463370662,
+      "duration": 20,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "a138f609d8d5697e9f63f7e1ed0e01fd",
+      "name": "After Hooks",
+      "status": "passed",
+      "steps": [
+        {
+          "stepId": "7a8e9e0ebbbdef107c49b56944357be5",
+          "name": "Fixture \"page\"",
+          "status": "passed",
+          "steps": [],
+          "parameters": [],
+          "start": 1798463370663,
+          "stop": 1798463370663,
+          "duration": 0,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "5e29965d97d4aaa40e1cfb684e2d5b5c",
+          "name": "Fixture \"context\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "688a75796d190440a2a93feb3b9a4b5f",
+              "name": "Close context",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463370694,
+              "stop": 1798463370697,
+              "duration": 3,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1798463370663,
+          "stop": 1798463370697,
+          "duration": 34,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        }
+      ],
+      "parameters": [],
+      "start": 1798463370663,
+      "stop": 1798463370698,
+      "duration": 35,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    }
+  ],
+  "error": {},
+  "testCase": {
+    "id": "5fa61693951c00d30822f439e7786a0b",
+    "externalId": "0d7f4ed9985cff8cf70eb9009106a5a5",
+    "name": "MOCK-01 | Empty global feed",
+    "fullName": "ui/mock.spec.ts › MOCK-01 | Empty global feed"
+  },
+  "environment": "default",
+  "setup": [],
+  "teardown": [],
+  "history": [],
+  "retries": [],
+  "breadcrumbs": [["ui", "ui\\mock.spec.ts"]],
+  "retry": false,
+  "titlePath": ["conduit", "mock.spec.ts"],
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "attachments": [],
+  "order": 23,
+  "categories": []
+}

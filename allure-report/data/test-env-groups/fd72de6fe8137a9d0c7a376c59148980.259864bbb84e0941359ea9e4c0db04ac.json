@@ -1,0 +1,7 @@
+{
+  "id": "fd72de6fe8137a9d0c7a376c59148980.259864bbb84e0941359ea9e4c0db04ac",
+  "fullName": "api/articles.spec.ts › API-10 | Create article with empty title",
+  "name": "API-10 | Create article with empty title",
+  "status": "passed",
+  "testResultsByEnv": { "default": "26332e761d5eb80352c8788656c58e91" }
+}

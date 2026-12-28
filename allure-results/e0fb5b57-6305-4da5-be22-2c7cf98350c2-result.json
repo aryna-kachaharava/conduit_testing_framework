@@ -1,0 +1,116 @@
+{
+  "uuid": "e0fb5b57-6305-4da5-be22-2c7cf98350c2",
+  "name": "API-12 | Get non-existent article",
+  "historyId": "77f9e511fa57f1fae05d96b5ed76d29e:259864bbb84e0941359ea9e4c0db04ac",
+  "status": "passed",
+  "statusDetails": {},
+  "stage": "finished",
+  "steps": [
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create request context",
+              "start": 1798464922158,
+              "uuid": "c94a0a14-8c2b-446e-a5c5-e6e0ec6ced32",
+              "stop": 1798464922159
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"request\"",
+          "start": 1798464922157,
+          "uuid": "263bea9e-876a-4fee-bad1-457f84e48176",
+          "stop": 1798464922161
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "Before Hooks",
+      "start": 1798464922156,
+      "uuid": "9d66ed51-aed9-4054-ae05-2a2c1b729569",
+      "stop": 1798464922161
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464922163,
+      "name": "GET",
+      "uuid": "5c7d612b-ce34-4e56-8837-c0ba896d6e4c",
+      "stop": 1798464922299
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464922300,
+      "name": "Expect \"toBe\"",
+      "uuid": "5a69e43b-16a6-46d1-87e8-f0aad9b07d84",
+      "stop": 1798464922287
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"request\"",
+          "start": 1798464922303,
+          "uuid": "0e6975e1-cd2d-4cb2-b0d2-059ca8c20664",
+          "stop": 1798464922333
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "After Hooks",
+      "start": 1798464922302,
+      "uuid": "fb90d216-14d0-43f6-86b5-1707c47e6e10",
+      "stop": 1798464922335
+    }
+  ],
+  "attachments": [],
+  "parameters": [{ "name": "Project", "value": "api" }],
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "conduit.articles.spec.ts" },
+    { "name": "_fallbackTestCaseId", "value": "a265d4bc740ebd0c436c91e31bda2c77" },
+    { "name": "titlePath", "value": " > api > api\\articles.spec.ts" },
+    { "name": "host", "value": "DESKTOP-D3FL62O" },
+    { "name": "thread", "value": "pid-28952-worker-0" },
+    { "name": "parentSuite", "value": "api" },
+    { "name": "suite", "value": "api\\articles.spec.ts" }
+  ],
+  "links": [],
+  "start": 1798464922154,
+  "testCaseId": "77f9e511fa57f1fae05d96b5ed76d29e",
+  "fullName": "api/articles.spec.ts › API-12 | Get non-existent article",
+  "titlePath": ["conduit", "articles.spec.ts"],
+  "stop": 1798464922330
+}

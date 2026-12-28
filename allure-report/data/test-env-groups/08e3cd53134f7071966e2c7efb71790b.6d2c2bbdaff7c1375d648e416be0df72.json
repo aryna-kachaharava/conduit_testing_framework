@@ -1,0 +1,7 @@
+{
+  "id": "08e3cd53134f7071966e2c7efb71790b.6d2c2bbdaff7c1375d648e416be0df72",
+  "fullName": "ui/articles.spec.ts › UI-09 | Non-existent article shows \"not found\"",
+  "name": "UI-09 | Non-existent article shows \"not found\"",
+  "status": "passed",
+  "testResultsByEnv": { "default": "ea22a3fbfdd786126935ea062f4b17f6" }
+}

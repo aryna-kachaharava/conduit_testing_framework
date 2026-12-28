@@ -1,0 +1,348 @@
+{
+  "uuid": "b4466c8b-a716-413b-bd83-e7488226df45",
+  "name": "MOCK-03 | Publish button is disabled during a slow request",
+  "historyId": "f46f6c193e65220268ed30cbb2d4a104:6d2c2bbdaff7c1375d648e416be0df72",
+  "status": "passed",
+  "statusDetails": {},
+  "stage": "finished",
+  "steps": [
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Launch browser",
+              "start": 1798464660456,
+              "uuid": "b8ec4790-9fa3-43be-95d4-aa3fbd726969",
+              "stop": 1798464660553
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"browser\"",
+          "start": 1798464660453,
+          "uuid": "016a0ce7-4622-4a56-9f81-61ddba7fb366",
+          "stop": 1798464660553
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create context",
+              "start": 1798464660555,
+              "uuid": "a3ae4a6e-024a-4a4b-91d5-d202af1d8d8c",
+              "stop": 1798464660563
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"context\"",
+          "start": 1798464660554,
+          "uuid": "af8652d3-cf28-479e-aad2-d2976178d86d",
+          "stop": 1798464660573
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create page",
+              "start": 1798464660574,
+              "uuid": "f6c933f5-e3e6-4ae4-acee-584ead27be8d",
+              "stop": 1798464660644
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"page\"",
+          "start": 1798464660573,
+          "uuid": "ea055add-3a24-46fb-a5c9-be285701f920",
+          "stop": 1798464660644
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create request context",
+              "start": 1798464660645,
+              "uuid": "efc4455a-7d14-43e7-8176-587774bcc855",
+              "stop": 1798464660646
+            },
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "POST",
+              "start": 1798464660651,
+              "uuid": "67f3c991-4744-4021-8581-97349fedafaa",
+              "stop": 1798464660883
+            },
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Expect \"toBe\"",
+              "start": 1798464660888,
+              "uuid": "2d60c7c5-1d55-43a9-807d-6347bb7f43c3",
+              "stop": 1798464660889
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"user\"",
+          "start": 1798464660644,
+          "uuid": "acc0fc3e-9b5a-4501-b1d4-ef2505a920ec",
+          "stop": 1798464660941
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"authPage\"",
+          "start": 1798464660941,
+          "uuid": "33d9a0d1-d28e-41a0-8f5b-e6315a860c6c",
+          "stop": 1798464660946
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "Before Hooks",
+      "start": 1798464660448,
+      "uuid": "7cb4734b-c72a-4bb4-95f5-134894c74b74",
+      "stop": 1798464660947
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464660953,
+      "name": "Navigate",
+      "uuid": "d3c560db-d276-4472-bf07-b1e5485d4efd",
+      "stop": 1798464664118
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464664124,
+      "name": "Fill \"Theatrum agnitio turbo solitudo pariatur usitas.\"",
+      "uuid": "5f5cfd2a-f9ca-428e-a558-8cd7d513bc97",
+      "stop": 1798464664445
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464664446,
+      "name": "Fill \"Experience the cyan brilliance of our Car, perfect for warmhearted environments\"",
+      "uuid": "92192104-ce45-4646-a1a4-2b66f5c80e31",
+      "stop": 1798464664461
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464664462,
+      "name": "Fill \"Uberrime vilitas vulticulus tracto admoneo commemoro vinum corrumpo curvo creo perspiciatis modi sum ante suffragium termes anser.\"",
+      "uuid": "bfa7a3d2-e24c-4531-a23c-638495c61460",
+      "stop": 1798464664479
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464664480,
+      "name": "Click",
+      "uuid": "ce6576c6-b569-45c0-91ee-577a621fe420",
+      "stop": 1798464664541
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464664542,
+      "name": "Expect \"toBeDisabled\"",
+      "uuid": "a85ca210-b5dd-4b0f-9c33-28666a95eea0",
+      "stop": 1798464664550
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464664551,
+      "name": "Expect \"toHaveText\"",
+      "uuid": "e362dd5e-46c1-43b0-9acc-4f754e9354ee",
+      "stop": 1798464664776
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464664777,
+      "name": "Expect \"toBe\"",
+      "uuid": "7975e68f-0688-4a4b-a74f-97229fa9a256",
+      "stop": 1798464664784
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"authPage\"",
+          "start": 1798464664779,
+          "uuid": "e286e995-94ff-4a18-b3c6-634b0e11a2e5",
+          "stop": 1798464664779
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"user\"",
+          "start": 1798464664779,
+          "uuid": "c12c7f85-d41d-4da7-b88b-30855b3c6372",
+          "stop": 1798464664779
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"page\"",
+          "start": 1798464664779,
+          "uuid": "2c370d97-447c-4865-a90e-79b7af04c265",
+          "stop": 1798464664779
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Close context",
+              "start": 1798464665093,
+              "uuid": "7585f42d-d8ed-483c-a04d-06c6e859d831",
+              "stop": 1798464665099
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"context\"",
+          "start": 1798464664779,
+          "uuid": "e12148af-6a9f-4548-b262-fc7337cd736a",
+          "stop": 1798464665099
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "After Hooks",
+      "start": 1798464664778,
+      "uuid": "4bf44db7-3990-42f9-9725-2e2c4063700a",
+      "stop": 1798464665102
+    }
+  ],
+  "attachments": [],
+  "parameters": [{ "name": "Project", "value": "ui" }],
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "conduit.mock.spec.ts" },
+    { "name": "_fallbackTestCaseId", "value": "dad8c42b96136c449fd7bdc74def8ab6" },
+    { "name": "titlePath", "value": " > ui > ui\\mock.spec.ts" },
+    { "name": "host", "value": "DESKTOP-D3FL62O" },
+    { "name": "thread", "value": "pid-35480-worker-0" },
+    { "name": "parentSuite", "value": "ui" },
+    { "name": "suite", "value": "ui\\mock.spec.ts" }
+  ],
+  "links": [],
+  "start": 1798464660407,
+  "testCaseId": "f46f6c193e65220268ed30cbb2d4a104",
+  "fullName": "ui/mock.spec.ts › MOCK-03 |  Publish button is disabled during a slow request",
+  "titlePath": ["conduit", "mock.spec.ts"],
+  "stop": 1798464664952
+}

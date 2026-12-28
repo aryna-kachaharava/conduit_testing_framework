@@ -1,0 +1,166 @@
+{
+  "uuid": "e0b42d67-5beb-4a4b-bbc4-880ecaf4e099",
+  "name": "MOCK-01 | Empty global feed",
+  "historyId": "0d7f4ed9985cff8cf70eb9009106a5a5:6d2c2bbdaff7c1375d648e416be0df72",
+  "status": "passed",
+  "statusDetails": {},
+  "stage": "finished",
+  "steps": [
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create context",
+              "start": 1798464949393,
+              "uuid": "a2edf764-92d0-49b1-9a34-d5e352a082ec",
+              "stop": 1798464949395
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"context\"",
+          "start": 1798464949392,
+          "uuid": "085f873c-6213-4a27-80f9-17fc8cc614df",
+          "stop": 1798464949397
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create page",
+              "start": 1798464949397,
+              "uuid": "9a5bd5e3-187d-438e-9faa-6b09a568fe36",
+              "stop": 1798464949452
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"page\"",
+          "start": 1798464949397,
+          "uuid": "14c8e1e9-a5b7-481a-9b85-1250725b2062",
+          "stop": 1798464949452
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "Before Hooks",
+      "start": 1798464949392,
+      "uuid": "d0084d06-8aed-4885-869a-d2407937ee40",
+      "stop": 1798464949452
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464949456,
+      "name": "Navigate",
+      "uuid": "8e40821c-934f-453f-8626-10a7470d7f8e",
+      "stop": 1798464949870
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464949871,
+      "name": "Expect \"toBeVisible\"",
+      "uuid": "749242db-f9a0-4af8-8f9f-66d64adc0ab5",
+      "stop": 1798464949890
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"page\"",
+          "start": 1798464949891,
+          "uuid": "fa928356-fd22-4288-9dbd-0daf7877aa10",
+          "stop": 1798464949891
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Close context",
+              "start": 1798464949948,
+              "uuid": "ad52cad6-159c-4d16-a134-caea92d9b64a",
+              "stop": 1798464949953
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"context\"",
+          "start": 1798464949891,
+          "uuid": "46f81d06-a825-4cde-9610-47f21c9302ce",
+          "stop": 1798464949953
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "After Hooks",
+      "start": 1798464949891,
+      "uuid": "b0d71af7-33a5-4f29-8a6b-bab37da0ac48",
+      "stop": 1798464949954
+    }
+  ],
+  "attachments": [],
+  "parameters": [{ "name": "Project", "value": "ui" }],
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "conduit.mock.spec.ts" },
+    { "name": "_fallbackTestCaseId", "value": "506937f95a98517053ac74d3f44ea714" },
+    { "name": "titlePath", "value": " > ui > ui\\mock.spec.ts" },
+    { "name": "host", "value": "DESKTOP-D3FL62O" },
+    { "name": "thread", "value": "pid-28952-worker-0" },
+    { "name": "parentSuite", "value": "ui" },
+    { "name": "suite", "value": "ui\\mock.spec.ts" }
+  ],
+  "links": [],
+  "start": 1798464949391,
+  "testCaseId": "0d7f4ed9985cff8cf70eb9009106a5a5",
+  "fullName": "ui/mock.spec.ts › MOCK-01 | Empty global feed",
+  "titlePath": ["conduit", "mock.spec.ts"],
+  "stop": 1798464949951
+}

@@ -1,0 +1,198 @@
+{
+  "id": "204cd9a2270510d80db3140001ffd144",
+  "name": "API-02 | User login",
+  "start": 1798463342141,
+  "stop": 1798463342341,
+  "duration": 200,
+  "status": "passed",
+  "fullName": "api/auth.spec.ts › API-02 | User login",
+  "retryHash": "d6a093bafbbaedf12eca9aa12b6e9241.259864bbb84e0941359ea9e4c0db04ac",
+  "testCaseHash": "d6a093bafbbaedf12eca9aa12b6e9241",
+  "parametersHash": "259864bbb84e0941359ea9e4c0db04ac",
+  "environmentHash": null,
+  "flaky": false,
+  "muted": false,
+  "known": false,
+  "isRetry": false,
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "conduit.auth.spec.ts" },
+    { "name": "titlePath", "value": " > api > api\\auth.spec.ts" },
+    { "name": "host", "value": "DESKTOP-D3FL62O" },
+    { "name": "thread", "value": "pid-25276-worker-0" },
+    { "name": "parentSuite", "value": "api" },
+    { "name": "suite", "value": "api\\auth.spec.ts" }
+  ],
+  "groupedLabels": {
+    "language": ["javascript"],
+    "framework": ["playwright"],
+    "package": ["conduit.auth.spec.ts"],
+    "titlePath": [" > api > api\\auth.spec.ts"],
+    "host": ["DESKTOP-D3FL62O"],
+    "thread": ["pid-25276-worker-0"],
+    "parentSuite": ["api"],
+    "suite": ["api\\auth.spec.ts"]
+  },
+  "parameters": [
+    { "name": "Project", "value": "api", "hidden": false, "excluded": false, "masked": false }
+  ],
+  "links": [],
+  "steps": [
+    {
+      "stepId": "02d8242e4d60a36dcadf5a4b1087ce53",
+      "name": "Before Hooks",
+      "status": "passed",
+      "steps": [
+        {
+          "stepId": "01d047a5909ea07e8907177c6b090f0a",
+          "name": "Fixture \"request\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "f99cdc26f14149384077a79adb335598",
+              "name": "Create request context",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463342146,
+              "stop": 1798463342147,
+              "duration": 1,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1798463342144,
+          "stop": 1798463342150,
+          "duration": 6,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        }
+      ],
+      "parameters": [],
+      "start": 1798463342143,
+      "stop": 1798463342150,
+      "duration": 7,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "8b69f6cad41fb2e4c4c298e763858e57",
+      "name": "POST",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463342151,
+      "stop": 1798463342279,
+      "duration": 128,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "ae75a5ec39141919981a118a9d1f5c16",
+      "name": "Expect \"toBe\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463342279,
+      "stop": 1798463342289,
+      "duration": 10,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "ef42f6e5c8bbf95d6a26fc4c93f57551",
+      "name": "POST",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463342281,
+      "stop": 1798463342341,
+      "duration": 60,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "ff3d9f0888593ff0862a797c647fd1e2",
+      "name": "Expect \"toBe\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463342341,
+      "stop": 1798463342350,
+      "duration": 9,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "b4a43c428c974896ad976d6cf273798f",
+      "name": "Expect \"toBe\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463342342,
+      "stop": 1798463342351,
+      "duration": 9,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "b4a43c428c974896ad976d6cf273798f",
+      "name": "Expect \"toBe\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463342342,
+      "stop": 1798463342351,
+      "duration": 9,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "fc512bee3465fafb618818afe203cc3d",
+      "name": "After Hooks",
+      "status": "passed",
+      "steps": [
+        {
+          "stepId": "84c8165c97f2de106bac0abf7670b055",
+          "name": "Fixture \"request\"",
+          "status": "passed",
+          "steps": [],
+          "parameters": [],
+          "start": 1798463342342,
+          "stop": 1798463342345,
+          "duration": 3,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        }
+      ],
+      "parameters": [],
+      "start": 1798463342342,
+      "stop": 1798463342345,
+      "duration": 3,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    }
+  ],
+  "error": {},
+  "testCase": {
+    "id": "d6a093bafbbaedf12eca9aa12b6e9241",
+    "externalId": "d61bab36382be4b88cb497e948ab213a",
+    "name": "API-02 | User login",
+    "fullName": "api/auth.spec.ts › API-02 | User login"
+  },
+  "environment": "default",
+  "setup": [],
+  "teardown": [],
+  "history": [],
+  "retries": [],
+  "breadcrumbs": [["api", "api\\auth.spec.ts"]],
+  "retry": false,
+  "titlePath": ["conduit", "auth.spec.ts"],
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "attachments": [],
+  "order": 9,
+  "categories": []
+}

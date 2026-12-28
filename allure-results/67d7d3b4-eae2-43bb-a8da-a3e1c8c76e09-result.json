@@ -1,0 +1,238 @@
+{
+  "uuid": "67d7d3b4-eae2-43bb-a8da-a3e1c8c76e09",
+  "name": "API-11 | Update another user's article",
+  "historyId": "d6625b274dfdee5ecbf862b708aa9c76:259864bbb84e0941359ea9e4c0db04ac",
+  "status": "passed",
+  "statusDetails": {},
+  "stage": "finished",
+  "steps": [
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create request context",
+              "start": 1798464921611,
+              "uuid": "a1b41fc2-0594-400c-abe2-973e2987f729",
+              "stop": 1798464921612
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"request\"",
+          "start": 1798464921611,
+          "uuid": "4eea0c97-4bc6-483a-a1ad-aae654ff1f5e",
+          "stop": 1798464921615
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create request context",
+              "start": 1798464921615,
+              "uuid": "ea805e56-309f-48fd-98a4-f454113e4339",
+              "stop": 1798464921617
+            },
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "POST",
+              "start": 1798464921620,
+              "uuid": "955f202a-acf9-4fcc-b9a6-e1bc5cf92bbc",
+              "stop": 1798464921756
+            },
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Expect \"toBe\"",
+              "start": 1798464921757,
+              "uuid": "ffd9a834-759d-440b-b4d7-c18d6e112d45",
+              "stop": 1798464921757
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"user\"",
+          "start": 1798464921615,
+          "uuid": "43ab41e0-2e65-40b6-b274-d9684c6f199d",
+          "stop": 1798464921803
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create request context",
+              "start": 1798464921804,
+              "uuid": "6015b190-1483-4926-84a7-98487a3029b4",
+              "stop": 1798464921805
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"authRequest\"",
+          "start": 1798464921804,
+          "uuid": "42acad89-1cb5-4441-b298-750daa2b813d",
+          "stop": 1798464921807
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "Before Hooks",
+      "start": 1798464921609,
+      "uuid": "ff202347-8a2e-493d-8b84-f8fc7059089b",
+      "stop": 1798464921807
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464921808,
+      "name": "GET",
+      "uuid": "23359827-4025-4556-a376-01a1dd9c8b25",
+      "stop": 1798464921955
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464921956,
+      "name": "Expect \"toBe\"",
+      "uuid": "de843ddb-01bc-467e-93b4-af95a5e27a5f",
+      "stop": 1798464921943
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464921958,
+      "name": "PUT",
+      "uuid": "9f2a75da-d673-4a74-87d4-19e8e16cd792",
+      "stop": 1798464922103
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464922104,
+      "name": "Expect \"toBe\"",
+      "uuid": "5a763ada-934d-4b21-8e32-d22af52df798",
+      "stop": 1798464922090
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"authRequest\"",
+          "start": 1798464922104,
+          "uuid": "c803fe28-375d-42d7-af21-8c4e9393a6df",
+          "stop": 1798464922134
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"user\"",
+          "start": 1798464922134,
+          "uuid": "5e192cd1-49d4-41f4-85c4-192ff92964ac",
+          "stop": 1798464922135
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"request\"",
+          "start": 1798464922135,
+          "uuid": "82810c7a-e11f-4517-9dee-9745722b81c1",
+          "stop": 1798464922138
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "After Hooks",
+      "start": 1798464922104,
+      "uuid": "8caa9a77-5caa-4131-8dff-9dcdb07b806a",
+      "stop": 1798464922140
+    }
+  ],
+  "attachments": [],
+  "parameters": [{ "name": "Project", "value": "api" }],
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "conduit.articles.spec.ts" },
+    { "name": "_fallbackTestCaseId", "value": "4172ba0c030b0b532f3504017592a6cb" },
+    { "name": "titlePath", "value": " > api > api\\articles.spec.ts" },
+    { "name": "host", "value": "DESKTOP-D3FL62O" },
+    { "name": "thread", "value": "pid-28952-worker-0" },
+    { "name": "parentSuite", "value": "api" },
+    { "name": "suite", "value": "api\\articles.spec.ts" }
+  ],
+  "links": [],
+  "start": 1798464921607,
+  "testCaseId": "d6625b274dfdee5ecbf862b708aa9c76",
+  "fullName": "api/articles.spec.ts › API-11 | Update another user's article",
+  "titlePath": ["conduit", "articles.spec.ts"],
+  "stop": 1798464922134
+}

@@ -1,0 +1,188 @@
+{
+  "uuid": "a2dff566-4b06-4d9b-b272-f2ab5a213371",
+  "name": "UI-09 | Non-existent article shows \"not found\"",
+  "historyId": "8d122a2fd62de195db98c884ef5690c0:6d2c2bbdaff7c1375d648e416be0df72",
+  "status": "passed",
+  "statusDetails": {
+    "message": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('Article not found')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('Article not found') with timeout 5000ms\n  - waiting for getByText('Article not found')\n",
+    "trace": "  67 |   await articlePage.open('non-existent-slug-12345');\n  68 |\n> 69 |   await expect(page.getByText('Article not found')).toBeVisible();\n     |                                                     ^\n  70 | });\n  71 |\n  72 | test('UI-10 | Article with special characters title opens', async ({ authPage, authRequest }) => {\n\nError: expect(locator).toBeVisible() failed\n\nLocator: getByText('Article not found')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('Article not found') with timeout 5000ms\n  - waiting for getByText('Article not found')\n\n    at D:\\!!!work\\Conduit\\tests\\ui\\articles.spec.ts:69:53"
+  },
+  "stage": "finished",
+  "steps": [
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create context",
+              "start": 1798464933187,
+              "uuid": "9d2ec556-4576-44c0-8160-747819ed9e02",
+              "stop": 1798464933190
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"context\"",
+          "start": 1798464933186,
+          "uuid": "e1e19302-32bc-408a-ad3c-8cca4ce6f55f",
+          "stop": 1798464933192
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create page",
+              "start": 1798464933193,
+              "uuid": "499394ea-657d-4539-a529-19fe7344a95f",
+              "stop": 1798464933250
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"page\"",
+          "start": 1798464933192,
+          "uuid": "665a6a4f-7d0c-452a-bcf7-5927c11411d3",
+          "stop": 1798464933250
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "Before Hooks",
+      "start": 1798464933186,
+      "uuid": "a3e3532d-2f02-4334-9816-5a78b7a3fde3",
+      "stop": 1798464933250
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464933251,
+      "name": "Navigate",
+      "uuid": "9ec6c792-0e20-4a53-9960-b8823ca89610",
+      "stop": 1798464933681
+    },
+    {
+      "status": "failed",
+      "statusDetails": {
+        "message": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('Article not found')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('Article not found') with timeout 5000ms\n  - waiting for getByText('Article not found')\n",
+        "trace": "  67 |   await articlePage.open('non-existent-slug-12345');\n  68 |\n> 69 |   await expect(page.getByText('Article not found')).toBeVisible();\n     |                                                     ^\n  70 | });\n  71 |\n  72 | test('UI-10 | Article with special characters title opens', async ({ authPage, authRequest }) => {\n\nError: expect(locator).toBeVisible() failed\n\nLocator: getByText('Article not found')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('Article not found') with timeout 5000ms\n  - waiting for getByText('Article not found')\n\n    at D:\\!!!work\\Conduit\\tests\\ui\\articles.spec.ts:69:53"
+      },
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464933682,
+      "name": "Expect \"toBeVisible\"",
+      "uuid": "3e8412a6-8d3e-4761-a55c-340358d65c94",
+      "stop": 1798464938709
+    },
+    {
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [
+        {
+          "name": "error-context",
+          "source": "932713a5-592c-4957-9f38-79fdf6ec579b-attachment.md",
+          "type": "text/markdown"
+        }
+      ],
+      "parameters": [],
+      "start": 1798464938765,
+      "name": "error-context",
+      "stop": 1798464938765
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"page\"",
+          "start": 1798464938710,
+          "uuid": "d53cfab8-8e83-45a6-898c-958534f0e0e1",
+          "stop": 1798464938710
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Close context",
+              "start": 1798464938755,
+              "uuid": "0ded9e17-f194-46b7-bb3f-aa541f4c6295",
+              "stop": 1798464938762
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"context\"",
+          "start": 1798464938710,
+          "uuid": "077c0d2a-b0e3-4615-b8dc-a3640199dd92",
+          "stop": 1798464938762
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "After Hooks",
+      "start": 1798464938710,
+      "uuid": "e28a66b2-fe1c-41c5-b7d7-c38144def31e",
+      "stop": 1798464938766
+    }
+  ],
+  "attachments": [],
+  "parameters": [{ "name": "Project", "value": "ui" }],
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "conduit.articles.spec.ts" },
+    { "name": "_fallbackTestCaseId", "value": "07e345ed7fad7fbe04563ba267f6b062" },
+    { "name": "titlePath", "value": " > ui > ui\\articles.spec.ts" },
+    { "name": "host", "value": "DESKTOP-D3FL62O" },
+    { "name": "thread", "value": "pid-28952-worker-0" },
+    { "name": "parentSuite", "value": "ui" },
+    { "name": "suite", "value": "ui\\articles.spec.ts" }
+  ],
+  "links": [],
+  "start": 1798464933185,
+  "testCaseId": "8d122a2fd62de195db98c884ef5690c0",
+  "fullName": "ui/articles.spec.ts › UI-09 | Non-existent article shows \"not found\"",
+  "titlePath": ["conduit", "articles.spec.ts"],
+  "stop": 1798464938760
+}

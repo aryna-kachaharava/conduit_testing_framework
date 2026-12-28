@@ -1,0 +1,307 @@
+{
+  "id": "c6e13ca685a8c5d02e8f3f4a563a708c",
+  "name": "API-08 | Add and delete comment",
+  "start": 1798463342792,
+  "stop": 1798463343332,
+  "duration": 540,
+  "status": "passed",
+  "fullName": "api/comments.spec.ts › API-08 | Add and delete comment",
+  "retryHash": "386e3fda0cd5fdc9822928fe2b6711c5.259864bbb84e0941359ea9e4c0db04ac",
+  "testCaseHash": "386e3fda0cd5fdc9822928fe2b6711c5",
+  "parametersHash": "259864bbb84e0941359ea9e4c0db04ac",
+  "environmentHash": null,
+  "flaky": false,
+  "muted": false,
+  "known": false,
+  "isRetry": false,
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "conduit.comments.spec.ts" },
+    { "name": "titlePath", "value": " > api > api\\comments.spec.ts" },
+    { "name": "host", "value": "DESKTOP-D3FL62O" },
+    { "name": "thread", "value": "pid-25276-worker-0" },
+    { "name": "parentSuite", "value": "api" },
+    { "name": "suite", "value": "api\\comments.spec.ts" }
+  ],
+  "groupedLabels": {
+    "language": ["javascript"],
+    "framework": ["playwright"],
+    "package": ["conduit.comments.spec.ts"],
+    "titlePath": [" > api > api\\comments.spec.ts"],
+    "host": ["DESKTOP-D3FL62O"],
+    "thread": ["pid-25276-worker-0"],
+    "parentSuite": ["api"],
+    "suite": ["api\\comments.spec.ts"]
+  },
+  "parameters": [
+    { "name": "Project", "value": "api", "hidden": false, "excluded": false, "masked": false }
+  ],
+  "links": [],
+  "steps": [
+    {
+      "stepId": "32a4784e2bbe812780c6d4f56f666e40",
+      "name": "Before Hooks",
+      "status": "passed",
+      "steps": [
+        {
+          "stepId": "d3b17a69051af4db8e756c7dff873561",
+          "name": "Fixture \"user\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "cd8e886f132f13355d05b5e683a5cba6",
+              "name": "Create request context",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463342795,
+              "stop": 1798463342797,
+              "duration": 2,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            },
+            {
+              "stepId": "a492e55354cea57e8c23d93131dc1544",
+              "name": "POST",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463342800,
+              "stop": 1798463342947,
+              "duration": 147,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            },
+            {
+              "stepId": "7c2f834f611031b88c97deb3e763e347",
+              "name": "Expect \"toBe\"",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463342948,
+              "stop": 1798463342948,
+              "duration": 0,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1798463342794,
+          "stop": 1798463343005,
+          "duration": 211,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "52a0cbb66b9ca0aa6a889413658bfe05",
+          "name": "Fixture \"authRequest\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "e0acf264cce63162d358ce7be15e47ec",
+              "name": "Create request context",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463343006,
+              "stop": 1798463343007,
+              "duration": 1,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1798463343005,
+          "stop": 1798463343008,
+          "duration": 3,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        }
+      ],
+      "parameters": [],
+      "start": 1798463342793,
+      "stop": 1798463343008,
+      "duration": 215,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "1c9cea3b824e12bee33e0520023ef727",
+      "name": "POST",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463343009,
+      "stop": 1798463343154,
+      "duration": 145,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "be781b3494978fb6f17d931820eba263",
+      "name": "Expect \"toBe\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463343155,
+      "stop": 1798463343156,
+      "duration": 1,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "c6454441487fd25d499b3015ffbdda4d",
+      "name": "POST",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463343158,
+      "stop": 1798463343209,
+      "duration": 51,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "dcd0b78739910328634a7d0bf9b488e4",
+      "name": "Expect \"toBe\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463343210,
+      "stop": 1798463343219,
+      "duration": 9,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "417b9c25b3fb9da3da35b015c67cc469",
+      "name": "Expect \"toBe\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463343216,
+      "stop": 1798463343227,
+      "duration": 11,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "421c88d20df28f037b4ec831f524dc08",
+      "name": "DELETE",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463343218,
+      "stop": 1798463343269,
+      "duration": 51,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "30bf815f7cb7175f42087345f52f3d9c",
+      "name": "Expect \"toBe\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463343270,
+      "stop": 1798463343271,
+      "duration": 1,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "3f592d9d67aa480c1428af73948b0b63",
+      "name": "GET",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463343272,
+      "stop": 1798463343323,
+      "duration": 51,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "ba2c2109ca564b1a7c840a723fd14e92",
+      "name": "Expect \"toBe\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463343325,
+      "stop": 1798463343334,
+      "duration": 9,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "8a9d5f6b4777674a94987e67ee51da62",
+      "name": "Expect \"toHaveLength\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463343327,
+      "stop": 1798463343336,
+      "duration": 9,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "7e52c769a4a7065f2ad11d0f66d0a3ac",
+      "name": "After Hooks",
+      "status": "passed",
+      "steps": [
+        {
+          "stepId": "f7aec1655e550fd88353b19f339ee7de",
+          "name": "Fixture \"authRequest\"",
+          "status": "passed",
+          "steps": [],
+          "parameters": [],
+          "start": 1798463343328,
+          "stop": 1798463343334,
+          "duration": 6,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "835eab1e8a47ec6f69a2ba20084c5a3e",
+          "name": "Fixture \"user\"",
+          "status": "passed",
+          "steps": [],
+          "parameters": [],
+          "start": 1798463343334,
+          "stop": 1798463343334,
+          "duration": 0,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        }
+      ],
+      "parameters": [],
+      "start": 1798463343327,
+      "stop": 1798463343335,
+      "duration": 8,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    }
+  ],
+  "error": {},
+  "testCase": {
+    "id": "386e3fda0cd5fdc9822928fe2b6711c5",
+    "externalId": "70cf6a4f62a3a9dbc86bf4d2f06368ba",
+    "name": "API-08 | Add and delete comment",
+    "fullName": "api/comments.spec.ts › API-08 | Add and delete comment"
+  },
+  "environment": "default",
+  "setup": [],
+  "teardown": [],
+  "history": [],
+  "retries": [],
+  "breadcrumbs": [["api", "api\\comments.spec.ts"]],
+  "retry": false,
+  "titlePath": ["conduit", "comments.spec.ts"],
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "attachments": [],
+  "order": 12,
+  "categories": []
+}

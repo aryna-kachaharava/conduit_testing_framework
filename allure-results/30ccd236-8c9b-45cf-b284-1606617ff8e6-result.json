@@ -1,0 +1,116 @@
+{
+  "uuid": "30ccd236-8c9b-45cf-b284-1606617ff8e6",
+  "name": "API-04 | Registration with empty required field",
+  "historyId": "10354e8460250ab2d042e46aea6c8bd9:259864bbb84e0941359ea9e4c0db04ac",
+  "status": "passed",
+  "statusDetails": {},
+  "stage": "finished",
+  "steps": [
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create request context",
+              "start": 1798464923146,
+              "uuid": "f4a53751-1363-4076-b31c-c9b20dbf6c62",
+              "stop": 1798464923147
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"request\"",
+          "start": 1798464923146,
+          "uuid": "b4dadbd6-5e73-4b82-bb8e-a069b1b04961",
+          "stop": 1798464923150
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "Before Hooks",
+      "start": 1798464923144,
+      "uuid": "cfd75ab3-c5fc-48ac-827c-b20ace90c387",
+      "stop": 1798464923150
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464923152,
+      "name": "POST",
+      "uuid": "d7689b27-5d6e-441c-81e2-4343cd87ce3b",
+      "stop": 1798464923287
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464923288,
+      "name": "Expect \"toBe\"",
+      "uuid": "4beeb8a3-e5c0-467a-89dd-7e27b5275979",
+      "stop": 1798464923275
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"request\"",
+          "start": 1798464923291,
+          "uuid": "4b8e0860-0533-4e36-8198-9769fe72ffdf",
+          "stop": 1798464923322
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "After Hooks",
+      "start": 1798464923290,
+      "uuid": "34ce8f5b-5cd3-4fd9-8c20-fc6e6835d695",
+      "stop": 1798464923323
+    }
+  ],
+  "attachments": [],
+  "parameters": [{ "name": "Project", "value": "api" }],
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "conduit.auth.spec.ts" },
+    { "name": "_fallbackTestCaseId", "value": "5ea5931af5d38706fbe1eff3daf7bfe0" },
+    { "name": "titlePath", "value": " > api > api\\auth.spec.ts" },
+    { "name": "host", "value": "DESKTOP-D3FL62O" },
+    { "name": "thread", "value": "pid-28952-worker-0" },
+    { "name": "parentSuite", "value": "api" },
+    { "name": "suite", "value": "api\\auth.spec.ts" }
+  ],
+  "links": [],
+  "start": 1798464923143,
+  "testCaseId": "10354e8460250ab2d042e46aea6c8bd9",
+  "fullName": "api/auth.spec.ts › API-04 | Registration with empty required field",
+  "titlePath": ["conduit", "auth.spec.ts"],
+  "stop": 1798464923319
+}

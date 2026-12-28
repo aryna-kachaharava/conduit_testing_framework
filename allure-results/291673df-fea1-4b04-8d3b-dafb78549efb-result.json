@@ -1,0 +1,140 @@
+{
+  "uuid": "291673df-fea1-4b04-8d3b-dafb78549efb",
+  "name": "API-03 | Login with invalid password",
+  "historyId": "aa5e869d6f9d971b54412825da09c4fb:259864bbb84e0941359ea9e4c0db04ac",
+  "status": "passed",
+  "statusDetails": {},
+  "stage": "finished",
+  "steps": [
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create request context",
+              "start": 1798464922860,
+              "uuid": "b64b32b6-e0ad-41ff-8aed-778110d36d2f",
+              "stop": 1798464922861
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"request\"",
+          "start": 1798464922859,
+          "uuid": "4f2c89de-3df2-49c3-9cee-df288fa157d6",
+          "stop": 1798464922862
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "Before Hooks",
+      "start": 1798464922858,
+      "uuid": "c48662da-76c2-457d-9490-590e6a9d0e02",
+      "stop": 1798464922862
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464922864,
+      "name": "POST",
+      "uuid": "288b16a5-58a8-4543-8300-960f713589f4",
+      "stop": 1798464923010
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464923011,
+      "name": "Expect \"toBe\"",
+      "uuid": "8db24ea2-dcc1-4fec-8d09-b9320bac2ac7",
+      "stop": 1798464922997
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464923012,
+      "name": "POST",
+      "uuid": "dd76220c-0fff-4968-8fcb-42831fb9b616",
+      "stop": 1798464923065
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464923066,
+      "name": "Expect \"toBe\"",
+      "uuid": "03885546-d89c-4100-9e0a-563d7fd82433",
+      "stop": 1798464923053
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"request\"",
+          "start": 1798464923084,
+          "uuid": "15648533-6ced-4a0f-b52c-2c8e9d13913e",
+          "stop": 1798464923089
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "After Hooks",
+      "start": 1798464923083,
+      "uuid": "e81b069c-bd0c-40bc-82ab-9bfe582c7c14",
+      "stop": 1798464923090
+    }
+  ],
+  "attachments": [],
+  "parameters": [{ "name": "Project", "value": "api" }],
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "conduit.auth.spec.ts" },
+    { "name": "_fallbackTestCaseId", "value": "e8db394babdbf93dac5ac9fccc1cf638" },
+    { "name": "titlePath", "value": " > api > api\\auth.spec.ts" },
+    { "name": "host", "value": "DESKTOP-D3FL62O" },
+    { "name": "thread", "value": "pid-28952-worker-0" },
+    { "name": "parentSuite", "value": "api" },
+    { "name": "suite", "value": "api\\auth.spec.ts" }
+  ],
+  "links": [],
+  "start": 1798464922856,
+  "testCaseId": "aa5e869d6f9d971b54412825da09c4fb",
+  "fullName": "api/auth.spec.ts › API-03 | Login with invalid password",
+  "titlePath": ["conduit", "auth.spec.ts"],
+  "stop": 1798464923085
+}

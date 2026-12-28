@@ -1,0 +1,394 @@
+{
+  "id": "d7b8867d43d75eee8dc0993e080eeabd",
+  "name": "UI-04 | Create article",
+  "start": 1798463344160,
+  "stop": 1798463345971,
+  "duration": 1811,
+  "status": "passed",
+  "fullName": "ui/articles.spec.ts › UI-04 | Create article",
+  "retryHash": "9eb2a042812838f18e273509ae94899e.6d2c2bbdaff7c1375d648e416be0df72",
+  "testCaseHash": "9eb2a042812838f18e273509ae94899e",
+  "parametersHash": "6d2c2bbdaff7c1375d648e416be0df72",
+  "environmentHash": null,
+  "flaky": false,
+  "muted": false,
+  "known": false,
+  "isRetry": false,
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "conduit.articles.spec.ts" },
+    { "name": "titlePath", "value": " > ui > ui\\articles.spec.ts" },
+    { "name": "host", "value": "DESKTOP-D3FL62O" },
+    { "name": "thread", "value": "pid-25276-worker-0" },
+    { "name": "parentSuite", "value": "ui" },
+    { "name": "suite", "value": "ui\\articles.spec.ts" }
+  ],
+  "groupedLabels": {
+    "language": ["javascript"],
+    "framework": ["playwright"],
+    "package": ["conduit.articles.spec.ts"],
+    "titlePath": [" > ui > ui\\articles.spec.ts"],
+    "host": ["DESKTOP-D3FL62O"],
+    "thread": ["pid-25276-worker-0"],
+    "parentSuite": ["ui"],
+    "suite": ["ui\\articles.spec.ts"]
+  },
+  "parameters": [
+    { "name": "Project", "value": "ui", "hidden": false, "excluded": false, "masked": false }
+  ],
+  "links": [],
+  "steps": [
+    {
+      "stepId": "35e2563c52239ca6af80858af410fa4a",
+      "name": "Before Hooks",
+      "status": "passed",
+      "steps": [
+        {
+          "stepId": "c124e5a107456496d9f908a17ba2f43c",
+          "name": "Fixture \"browser\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "12accc624c797cee7557832797126a2d",
+              "name": "Launch browser",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463344202,
+              "stop": 1798463344321,
+              "duration": 119,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1798463344200,
+          "stop": 1798463344322,
+          "duration": 122,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "7b7777b7f2aa3f0d3ed568d5ab99615f",
+          "name": "Fixture \"context\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "455fb8039a671ef6ea5a7be89018b935",
+              "name": "Create context",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463344324,
+              "stop": 1798463344333,
+              "duration": 9,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1798463344323,
+          "stop": 1798463344355,
+          "duration": 32,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "48a3712eb51da08b639cd3d8cf0f3ca7",
+          "name": "Fixture \"page\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "c44342bc9297d92d36692f3d342f0b0d",
+              "name": "Create page",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463344356,
+              "stop": 1798463344432,
+              "duration": 76,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1798463344355,
+          "stop": 1798463344432,
+          "duration": 77,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "b2c69fd389037f2ae80ee201209ba3b6",
+          "name": "Fixture \"user\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "850535143b02f1bbe8e259d3f810eed2",
+              "name": "Create request context",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463344434,
+              "stop": 1798463344435,
+              "duration": 1,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            },
+            {
+              "stepId": "cacdbd5db34780748567629b41277f22",
+              "name": "POST",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463344440,
+              "stop": 1798463344620,
+              "duration": 180,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            },
+            {
+              "stepId": "3abca07b501cc6ae642fdc98a25bd5ba",
+              "name": "Expect \"toBe\"",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463344624,
+              "stop": 1798463344625,
+              "duration": 1,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1798463344433,
+          "stop": 1798463344678,
+          "duration": 245,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "ee8a0020bdeace1e0a1ff95aa0ceebcf",
+          "name": "Fixture \"authPage\"",
+          "status": "passed",
+          "steps": [],
+          "parameters": [],
+          "start": 1798463344678,
+          "stop": 1798463344681,
+          "duration": 3,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        }
+      ],
+      "parameters": [],
+      "start": 1798463344196,
+      "stop": 1798463344681,
+      "duration": 485,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "48091043560ada0878dc6edc1e58a7e1",
+      "name": "Navigate",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463344684,
+      "stop": 1798463345173,
+      "duration": 489,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "83405b5f1c8af49748aa7cce163e71ac",
+      "name": "Fill \"Thesis arca conturbo brevis territo compono carpo conservo.\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463345178,
+      "stop": 1798463345536,
+      "duration": 358,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "2ff0c86fcf74c61da2e19afd845041f2",
+      "name": "Fill \"The Customer-focused 24/7 workforce Shoes offers reliable performance and nutritious design\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463345537,
+      "stop": 1798463345550,
+      "duration": 13,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "75a8bad59026c932377abe0b02b82fda",
+      "name": "Fill \"Virga teres est tergum aperio vir altus coniecto crustulum crustulum libero decretum optio cito via vinum aduro una vox tenuis cado.\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463345551,
+      "stop": 1798463345561,
+      "duration": 10,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "c123937de5f8fc798b9e5b63bc71bc25",
+      "name": "Fill \"qa\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463345562,
+      "stop": 1798463345572,
+      "duration": 10,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "2d72cc484088e36f750d021e41c72192",
+      "name": "Press \"Enter\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463345573,
+      "stop": 1798463345585,
+      "duration": 12,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "febe16ad06e9405f48c1ab11c73727ca",
+      "name": "Click",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463345585,
+      "stop": 1798463345646,
+      "duration": 61,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "becaea56c9d810887e89698ffab2243d",
+      "name": "Expect \"toHaveText\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463345647,
+      "stop": 1798463345984,
+      "duration": 337,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "3a0a43d63116509d6a450562c043d4d0",
+      "name": "Expect \"toBeVisible\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463345986,
+      "stop": 1798463346051,
+      "duration": 65,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "7809c7824c09fcc8db114ee6354bc47a",
+      "name": "After Hooks",
+      "status": "passed",
+      "steps": [
+        {
+          "stepId": "ac88c680d02af70a10b1e909740264a0",
+          "name": "Fixture \"authPage\"",
+          "status": "passed",
+          "steps": [],
+          "parameters": [],
+          "start": 1798463346052,
+          "stop": 1798463346052,
+          "duration": 0,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "c88ac386c8a4507ab2b7f3fd0346d0a1",
+          "name": "Fixture \"user\"",
+          "status": "passed",
+          "steps": [],
+          "parameters": [],
+          "start": 1798463346052,
+          "stop": 1798463346052,
+          "duration": 0,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "0b2ad25decf5a874615cc27ae56266ad",
+          "name": "Fixture \"page\"",
+          "status": "passed",
+          "steps": [],
+          "parameters": [],
+          "start": 1798463346052,
+          "stop": 1798463346052,
+          "duration": 0,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "f915452383028da87ecf82520766c7b9",
+          "name": "Fixture \"context\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "40144eb53ac3049344c11f3fd2212707",
+              "name": "Close context",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463346127,
+              "stop": 1798463346133,
+              "duration": 6,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1798463346052,
+          "stop": 1798463346133,
+          "duration": 81,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        }
+      ],
+      "parameters": [],
+      "start": 1798463346051,
+      "stop": 1798463346137,
+      "duration": 86,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    }
+  ],
+  "error": {},
+  "testCase": {
+    "id": "9eb2a042812838f18e273509ae94899e",
+    "externalId": "e026a8d01e9c30c72667ad9917f2345f",
+    "name": "UI-04 | Create article",
+    "fullName": "ui/articles.spec.ts › UI-04 | Create article"
+  },
+  "environment": "default",
+  "setup": [],
+  "teardown": [],
+  "history": [],
+  "retries": [],
+  "breadcrumbs": [["ui", "ui\\articles.spec.ts"]],
+  "retry": false,
+  "titlePath": ["conduit", "articles.spec.ts"],
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "attachments": [],
+  "order": 13,
+  "categories": []
+}

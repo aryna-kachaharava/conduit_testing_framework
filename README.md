@@ -47,6 +47,10 @@ Other commands: `npm run lint`, `npm run typecheck`, `npm run format`, `npx play
 - Tests run with `workers: 1` because parallel registrations can receive the same token (BUG-03).
 - Known defects are marked with `test.fail()`.
 
+## Report
+
+![Allure report](docs/screenshots/allure.png)
+
 ## Known bugs
 
 | ID     | Summary                                        |
@@ -54,6 +58,8 @@ Other commands: `npm run lint`, `npm run typecheck`, `npm run format`, `npx play
 | BUG-01 | Blank page for a non-existent article          |
 | BUG-02 | Blank page for a title with special characters |
 | BUG-03 | Same token issued to different users           |
-| BUG-04 | Double click publishes with two requests       |
 
-Details: [bug reports](docs/bug_reports.md).
+Details:
+![BUG-01](screenshots/bug-01.png)
+![BUG-02, step 1](screenshots/bug-02.1.png)
+![BUG-02, step 2](screenshots/bug-02.2.png)

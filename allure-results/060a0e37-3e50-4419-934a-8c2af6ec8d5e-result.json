@@ -1,0 +1,164 @@
+{
+  "uuid": "060a0e37-3e50-4419-934a-8c2af6ec8d5e",
+  "name": "API-02 | User login",
+  "historyId": "d61bab36382be4b88cb497e948ab213a:259864bbb84e0941359ea9e4c0db04ac",
+  "status": "passed",
+  "statusDetails": {},
+  "stage": "finished",
+  "steps": [
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create request context",
+              "start": 1798463342146,
+              "uuid": "4b7cfb3e-2201-4ee1-b13a-aa5d873474e4",
+              "stop": 1798463342147
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"request\"",
+          "start": 1798463342144,
+          "uuid": "580aa776-9e9c-4b05-a594-3ec857557352",
+          "stop": 1798463342150
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "Before Hooks",
+      "start": 1798463342143,
+      "uuid": "fd60c9f9-d3da-4c44-9cc7-07fc53401407",
+      "stop": 1798463342150
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798463342151,
+      "name": "POST",
+      "uuid": "81c49efc-6285-437c-ad2b-4210f6503741",
+      "stop": 1798463342279
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798463342279,
+      "name": "Expect \"toBe\"",
+      "uuid": "10fdc601-5bd2-44fa-ac1d-2e3a5bca738f",
+      "stop": 1798463342289
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798463342281,
+      "name": "POST",
+      "uuid": "fc4e0ed3-fcac-4370-b21c-0dff6b434e97",
+      "stop": 1798463342341
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798463342341,
+      "name": "Expect \"toBe\"",
+      "uuid": "e8c8031f-e99e-4dbf-a4a0-c05ac1cc4f50",
+      "stop": 1798463342350
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798463342342,
+      "name": "Expect \"toBe\"",
+      "uuid": "aac5ae78-6550-4522-b3fe-8e08ef6f963d",
+      "stop": 1798463342351
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798463342342,
+      "name": "Expect \"toBe\"",
+      "uuid": "8b41727e-3bfc-4d52-9f49-69612aaf2a9c",
+      "stop": 1798463342351
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"request\"",
+          "start": 1798463342342,
+          "uuid": "1cc7e350-f4a7-4707-b3df-db4188ee6a30",
+          "stop": 1798463342345
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "After Hooks",
+      "start": 1798463342342,
+      "uuid": "e67af6a1-0efb-4014-85a2-8667b8cf81e9",
+      "stop": 1798463342345
+    }
+  ],
+  "attachments": [],
+  "parameters": [{ "name": "Project", "value": "api" }],
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "conduit.auth.spec.ts" },
+    { "name": "_fallbackTestCaseId", "value": "0c2672ceec0e07d7bda01f5ce02da691" },
+    { "name": "titlePath", "value": " > api > api\\auth.spec.ts" },
+    { "name": "host", "value": "DESKTOP-D3FL62O" },
+    { "name": "thread", "value": "pid-25276-worker-0" },
+    { "name": "parentSuite", "value": "api" },
+    { "name": "suite", "value": "api\\auth.spec.ts" }
+  ],
+  "links": [],
+  "start": 1798463342141,
+  "testCaseId": "d61bab36382be4b88cb497e948ab213a",
+  "fullName": "api/auth.spec.ts › API-02 | User login",
+  "titlePath": ["conduit", "auth.spec.ts"],
+  "stop": 1798463342341
+}

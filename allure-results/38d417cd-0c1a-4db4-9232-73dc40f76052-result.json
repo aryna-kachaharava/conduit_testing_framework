@@ -1,0 +1,140 @@
+{
+  "uuid": "38d417cd-0c1a-4db4-9232-73dc40f76052",
+  "name": "API-01 | User registration",
+  "historyId": "789d5b612ff760a7b76d165dfbd31a7c:259864bbb84e0941359ea9e4c0db04ac",
+  "status": "passed",
+  "statusDetails": {},
+  "stage": "finished",
+  "steps": [
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create request context",
+              "start": 1798464922362,
+              "uuid": "a7a7283f-ec44-410a-a758-300f9aaf8708",
+              "stop": 1798464922363
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"request\"",
+          "start": 1798464922362,
+          "uuid": "4b5a1350-68a5-4c52-b502-cb3232637ab1",
+          "stop": 1798464922365
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "Before Hooks",
+      "start": 1798464922360,
+      "uuid": "2bbf16e4-21b0-4a25-971c-07aa947d5773",
+      "stop": 1798464922366
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464922367,
+      "name": "POST",
+      "uuid": "2171e043-cc1a-47d1-8b1e-6a5d84f9d4cd",
+      "stop": 1798464922508
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464922509,
+      "name": "Expect \"toBe\"",
+      "uuid": "cc005695-1bc2-4ece-bb30-de5a27ba3152",
+      "stop": 1798464922496
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464922514,
+      "name": "Expect \"toBe\"",
+      "uuid": "3e699ee1-9c31-45ce-8018-51e446995773",
+      "stop": 1798464922501
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464922515,
+      "name": "Expect \"toBe\"",
+      "uuid": "90d7e2ac-f1d3-4136-a247-aa7fb72b7cd0",
+      "stop": 1798464922501
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"request\"",
+          "start": 1798464922516,
+          "uuid": "d411e95c-2dc8-42a4-99a6-97d5aee8ac80",
+          "stop": 1798464922546
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "After Hooks",
+      "start": 1798464922515,
+      "uuid": "9703d297-5f97-4f9c-bc3d-92aaa11658d3",
+      "stop": 1798464922548
+    }
+  ],
+  "attachments": [],
+  "parameters": [{ "name": "Project", "value": "api" }],
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "conduit.auth.spec.ts" },
+    { "name": "_fallbackTestCaseId", "value": "a330b10ea4c5f72478060fd1d736bf48" },
+    { "name": "titlePath", "value": " > api > api\\auth.spec.ts" },
+    { "name": "host", "value": "DESKTOP-D3FL62O" },
+    { "name": "thread", "value": "pid-28952-worker-0" },
+    { "name": "parentSuite", "value": "api" },
+    { "name": "suite", "value": "api\\auth.spec.ts" }
+  ],
+  "links": [],
+  "start": 1798464922358,
+  "testCaseId": "789d5b612ff760a7b76d165dfbd31a7c",
+  "fullName": "api/auth.spec.ts › API-01 | User registration",
+  "titlePath": ["conduit", "auth.spec.ts"],
+  "stop": 1798464922543
+}

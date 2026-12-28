@@ -1,0 +1,150 @@
+{
+  "id": "ffa21ecbe4836faa090ec647c8fbca65",
+  "name": "API-04 | Registration with empty required field",
+  "start": 1798463342589,
+  "stop": 1798463342767,
+  "duration": 178,
+  "status": "passed",
+  "fullName": "api/auth.spec.ts › API-04 | Registration with empty required field",
+  "retryHash": "71b8738da2805d7c79cceaeaa13c4b3f.259864bbb84e0941359ea9e4c0db04ac",
+  "testCaseHash": "71b8738da2805d7c79cceaeaa13c4b3f",
+  "parametersHash": "259864bbb84e0941359ea9e4c0db04ac",
+  "environmentHash": null,
+  "flaky": false,
+  "muted": false,
+  "known": false,
+  "isRetry": false,
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "conduit.auth.spec.ts" },
+    { "name": "titlePath", "value": " > api > api\\auth.spec.ts" },
+    { "name": "host", "value": "DESKTOP-D3FL62O" },
+    { "name": "thread", "value": "pid-25276-worker-0" },
+    { "name": "parentSuite", "value": "api" },
+    { "name": "suite", "value": "api\\auth.spec.ts" }
+  ],
+  "groupedLabels": {
+    "language": ["javascript"],
+    "framework": ["playwright"],
+    "package": ["conduit.auth.spec.ts"],
+    "titlePath": [" > api > api\\auth.spec.ts"],
+    "host": ["DESKTOP-D3FL62O"],
+    "thread": ["pid-25276-worker-0"],
+    "parentSuite": ["api"],
+    "suite": ["api\\auth.spec.ts"]
+  },
+  "parameters": [
+    { "name": "Project", "value": "api", "hidden": false, "excluded": false, "masked": false }
+  ],
+  "links": [],
+  "steps": [
+    {
+      "stepId": "bb367acced491731ea70d0d3b04e70cb",
+      "name": "Before Hooks",
+      "status": "passed",
+      "steps": [
+        {
+          "stepId": "b10269ebbd5faf59c78c69b73ae461dc",
+          "name": "Fixture \"request\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "3ff7fb79b0d5ad9b58bc104849af2511",
+              "name": "Create request context",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463342591,
+              "stop": 1798463342592,
+              "duration": 1,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1798463342590,
+          "stop": 1798463342594,
+          "duration": 4,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        }
+      ],
+      "parameters": [],
+      "start": 1798463342589,
+      "stop": 1798463342594,
+      "duration": 5,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "3ab7be8ca1e267d8426e6d770097d6c7",
+      "name": "POST",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463342595,
+      "stop": 1798463342727,
+      "duration": 132,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "75d47f9030e3b7b44621332ad70e3a8d",
+      "name": "Expect \"toBe\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463342728,
+      "stop": 1798463342729,
+      "duration": 1,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "17c671a5d5e70e48342ce4e0cf9da0ac",
+      "name": "After Hooks",
+      "status": "passed",
+      "steps": [
+        {
+          "stepId": "5327c40fe59d0a33648900e6a988b00b",
+          "name": "Fixture \"request\"",
+          "status": "passed",
+          "steps": [],
+          "parameters": [],
+          "start": 1798463342731,
+          "stop": 1798463342769,
+          "duration": 38,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        }
+      ],
+      "parameters": [],
+      "start": 1798463342731,
+      "stop": 1798463342770,
+      "duration": 39,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    }
+  ],
+  "error": {},
+  "testCase": {
+    "id": "71b8738da2805d7c79cceaeaa13c4b3f",
+    "externalId": "10354e8460250ab2d042e46aea6c8bd9",
+    "name": "API-04 | Registration with empty required field",
+    "fullName": "api/auth.spec.ts › API-04 | Registration with empty required field"
+  },
+  "environment": "default",
+  "setup": [],
+  "teardown": [],
+  "history": [],
+  "retries": [],
+  "breadcrumbs": [["api", "api\\auth.spec.ts"]],
+  "retry": false,
+  "titlePath": ["conduit", "auth.spec.ts"],
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "attachments": [],
+  "order": 11,
+  "categories": []
+}

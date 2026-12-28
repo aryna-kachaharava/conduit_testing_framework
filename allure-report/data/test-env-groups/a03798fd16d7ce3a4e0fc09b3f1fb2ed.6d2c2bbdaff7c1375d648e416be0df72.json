@@ -1,0 +1,7 @@
+{
+  "id": "a03798fd16d7ce3a4e0fc09b3f1fb2ed.6d2c2bbdaff7c1375d648e416be0df72",
+  "fullName": "ui/auth.spec.ts › UI-08 | Guest cannot access editor",
+  "name": "UI-08 | Guest cannot access editor",
+  "status": "passed",
+  "testResultsByEnv": { "default": "43398fcfd2ea0c86178ccb372effe342" }
+}

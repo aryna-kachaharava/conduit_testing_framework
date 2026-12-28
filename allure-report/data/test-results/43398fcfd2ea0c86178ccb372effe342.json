@@ -1,0 +1,212 @@
+{
+  "id": "43398fcfd2ea0c86178ccb372effe342",
+  "name": "UI-08 | Guest cannot access editor",
+  "start": 1798463369138,
+  "stop": 1798463369959,
+  "duration": 821,
+  "status": "passed",
+  "fullName": "ui/auth.spec.ts › UI-08 | Guest cannot access editor",
+  "retryHash": "a03798fd16d7ce3a4e0fc09b3f1fb2ed.6d2c2bbdaff7c1375d648e416be0df72",
+  "testCaseHash": "a03798fd16d7ce3a4e0fc09b3f1fb2ed",
+  "parametersHash": "6d2c2bbdaff7c1375d648e416be0df72",
+  "environmentHash": null,
+  "flaky": false,
+  "muted": false,
+  "known": false,
+  "isRetry": false,
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "conduit.auth.spec.ts" },
+    { "name": "titlePath", "value": " > ui > ui\\auth.spec.ts" },
+    { "name": "host", "value": "DESKTOP-D3FL62O" },
+    { "name": "thread", "value": "pid-25276-worker-0" },
+    { "name": "parentSuite", "value": "ui" },
+    { "name": "suite", "value": "ui\\auth.spec.ts" }
+  ],
+  "groupedLabels": {
+    "language": ["javascript"],
+    "framework": ["playwright"],
+    "package": ["conduit.auth.spec.ts"],
+    "titlePath": [" > ui > ui\\auth.spec.ts"],
+    "host": ["DESKTOP-D3FL62O"],
+    "thread": ["pid-25276-worker-0"],
+    "parentSuite": ["ui"],
+    "suite": ["ui\\auth.spec.ts"]
+  },
+  "parameters": [
+    { "name": "Project", "value": "ui", "hidden": false, "excluded": false, "masked": false }
+  ],
+  "links": [],
+  "steps": [
+    {
+      "stepId": "24d4c4d711782caf534c81e8f8aa67ac",
+      "name": "Before Hooks",
+      "status": "passed",
+      "steps": [
+        {
+          "stepId": "54cbc9ccd464b4cb923d781b5e516d5f",
+          "name": "Fixture \"context\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "1e57181511a9352168ea8a2b975c1099",
+              "name": "Create context",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463369139,
+              "stop": 1798463369142,
+              "duration": 3,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1798463369139,
+          "stop": 1798463369145,
+          "duration": 6,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "258c994fb170ba93ed80133ca70a016f",
+          "name": "Fixture \"page\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "9b52da4d6c0e55b8a769b45f95fe7a03",
+              "name": "Create page",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463369145,
+              "stop": 1798463369203,
+              "duration": 58,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1798463369145,
+          "stop": 1798463369203,
+          "duration": 58,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        }
+      ],
+      "parameters": [],
+      "start": 1798463369139,
+      "stop": 1798463369203,
+      "duration": 64,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "62db594f1cef2662c5bf8ff43bcfea91",
+      "name": "Navigate",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463369204,
+      "stop": 1798463369789,
+      "duration": 585,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "c336cdbedb8584dafccefe7880c80906",
+      "name": "Expect \"toHaveURL\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463369790,
+      "stop": 1798463369830,
+      "duration": 40,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "3ab8876ef992c72bc97b61d6d396fa7d",
+      "name": "Expect \"toBeVisible\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463369831,
+      "stop": 1798463369850,
+      "duration": 19,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "87f91c60b3d022e0c7c4d1d962931ed9",
+      "name": "After Hooks",
+      "status": "passed",
+      "steps": [
+        {
+          "stepId": "3691c42aa23db7bff966027408a38acb",
+          "name": "Fixture \"page\"",
+          "status": "passed",
+          "steps": [],
+          "parameters": [],
+          "start": 1798463369850,
+          "stop": 1798463369851,
+          "duration": 1,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "aaac9f2b73c1ce41c9f7b94f5aa482ec",
+          "name": "Fixture \"context\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "e97ae6122b932486ed0c4ea92925e113",
+              "name": "Close context",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463369953,
+              "stop": 1798463369961,
+              "duration": 8,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1798463369851,
+          "stop": 1798463369961,
+          "duration": 110,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        }
+      ],
+      "parameters": [],
+      "start": 1798463369850,
+      "stop": 1798463369963,
+      "duration": 113,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    }
+  ],
+  "error": {},
+  "testCase": {
+    "id": "a03798fd16d7ce3a4e0fc09b3f1fb2ed",
+    "externalId": "4ac359f4979b6391afcc629ce643dcc4",
+    "name": "UI-08 | Guest cannot access editor",
+    "fullName": "ui/auth.spec.ts › UI-08 | Guest cannot access editor"
+  },
+  "environment": "default",
+  "setup": [],
+  "teardown": [],
+  "history": [],
+  "retries": [],
+  "breadcrumbs": [["ui", "ui\\auth.spec.ts"]],
+  "retry": false,
+  "titlePath": ["conduit", "auth.spec.ts"],
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "attachments": [],
+  "order": 22,
+  "categories": []
+}

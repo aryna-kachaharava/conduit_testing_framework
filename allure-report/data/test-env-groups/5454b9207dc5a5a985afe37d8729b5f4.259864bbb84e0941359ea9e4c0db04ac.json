@@ -1,0 +1,7 @@
+{
+  "id": "5454b9207dc5a5a985afe37d8729b5f4.259864bbb84e0941359ea9e4c0db04ac",
+  "fullName": "api/auth.spec.ts › API-03 | Login with invalid password",
+  "name": "API-03 | Login with invalid password",
+  "status": "passed",
+  "testResultsByEnv": { "default": "07178a2c3e8cc9d38602174d232995c3" }
+}

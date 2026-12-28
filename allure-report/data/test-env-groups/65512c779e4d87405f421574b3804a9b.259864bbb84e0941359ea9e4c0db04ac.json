@@ -1,0 +1,7 @@
+{
+  "id": "65512c779e4d87405f421574b3804a9b.259864bbb84e0941359ea9e4c0db04ac",
+  "fullName": "api/articles.spec.ts › API-12 | Get non-existent article",
+  "name": "API-12 | Get non-existent article",
+  "status": "passed",
+  "testResultsByEnv": { "default": "2ac20a9ec776e68ae85b167985b92c4b" }
+}

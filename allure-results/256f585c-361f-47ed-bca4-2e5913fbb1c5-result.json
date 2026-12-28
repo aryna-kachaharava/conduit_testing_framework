@@ -1,0 +1,225 @@
+{
+  "uuid": "256f585c-361f-47ed-bca4-2e5913fbb1c5",
+  "name": "API-07 | Delete own article",
+  "historyId": "c1c5def0d2ff228959ba4d442d20fbc9:259864bbb84e0941359ea9e4c0db04ac",
+  "status": "passed",
+  "statusDetails": {},
+  "stage": "finished",
+  "steps": [
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create request context",
+              "start": 1798463340038,
+              "uuid": "9e1aeed2-c38c-4216-8e48-3e0f6008717e",
+              "stop": 1798463340039
+            },
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "POST",
+              "start": 1798463340042,
+              "uuid": "d32a0549-3e5b-4846-bdd7-ee132d7fce68",
+              "stop": 1798463340188
+            },
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Expect \"toBe\"",
+              "start": 1798463340189,
+              "uuid": "96118a1a-e3d9-47c1-b75b-37b92fc9facc",
+              "stop": 1798463340189
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"user\"",
+          "start": 1798463340037,
+          "uuid": "e6f670f2-8080-41ee-8cc3-b154e8a9238b",
+          "stop": 1798463340253
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create request context",
+              "start": 1798463340254,
+              "uuid": "f7eb454c-81bf-4a80-b783-e13fbcdf3468",
+              "stop": 1798463340255
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"authRequest\"",
+          "start": 1798463340253,
+          "uuid": "b75c6672-ca31-49ed-8062-38bb64c3da47",
+          "stop": 1798463340258
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "Before Hooks",
+      "start": 1798463340035,
+      "uuid": "711bf96c-fa57-4d41-9361-3555494b6a02",
+      "stop": 1798463340258
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798463340260,
+      "name": "POST",
+      "uuid": "e6659a8e-1aa0-441c-98df-e0585544e506",
+      "stop": 1798463340402
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798463340403,
+      "name": "Expect \"toBe\"",
+      "uuid": "120bf3a9-2bc0-4b19-a5ae-a50995d1b7df",
+      "stop": 1798463340404
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798463340406,
+      "name": "DELETE",
+      "uuid": "d976ac15-d947-45e9-8dbf-858d917bfec7",
+      "stop": 1798463340456
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798463340457,
+      "name": "Expect \"toBe\"",
+      "uuid": "2d45eeee-32c0-4ab5-b1d2-613999b503b2",
+      "stop": 1798463340466
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798463340458,
+      "name": "GET",
+      "uuid": "c41af794-b998-432b-8e63-adcae5005975",
+      "stop": 1798463340508
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798463340509,
+      "name": "Expect \"toBe\"",
+      "uuid": "34b37e60-ec43-4254-b966-37f2644ba92d",
+      "stop": 1798463340518
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"authRequest\"",
+          "start": 1798463340510,
+          "uuid": "169c2738-3372-4ea8-a97e-8596f952f447",
+          "stop": 1798463340539
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"user\"",
+          "start": 1798463340539,
+          "uuid": "fc4ce238-ed0c-418a-9026-4c5209a6be40",
+          "stop": 1798463340539
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "After Hooks",
+      "start": 1798463340509,
+      "uuid": "938f3be6-4bbf-4a6f-8290-026b4383cd8b",
+      "stop": 1798463340540
+    }
+  ],
+  "attachments": [],
+  "parameters": [{ "name": "Project", "value": "api" }],
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "conduit.articles.spec.ts" },
+    { "name": "_fallbackTestCaseId", "value": "806b0a4f2f338799f3ec4578e8529b84" },
+    { "name": "titlePath", "value": " > api > api\\articles.spec.ts" },
+    { "name": "host", "value": "DESKTOP-D3FL62O" },
+    { "name": "thread", "value": "pid-25276-worker-0" },
+    { "name": "parentSuite", "value": "api" },
+    { "name": "suite", "value": "api\\articles.spec.ts" }
+  ],
+  "links": [],
+  "start": 1798463340034,
+  "testCaseId": "c1c5def0d2ff228959ba4d442d20fbc9",
+  "fullName": "api/articles.spec.ts › API-07 | Delete own article",
+  "titlePath": ["conduit", "articles.spec.ts"],
+  "stop": 1798463340536
+}

@@ -1,0 +1,150 @@
+{
+  "id": "2ac20a9ec776e68ae85b167985b92c4b",
+  "name": "API-12 | Get non-existent article",
+  "start": 1798463341757,
+  "stop": 1798463341928,
+  "duration": 171,
+  "status": "passed",
+  "fullName": "api/articles.spec.ts › API-12 | Get non-existent article",
+  "retryHash": "65512c779e4d87405f421574b3804a9b.259864bbb84e0941359ea9e4c0db04ac",
+  "testCaseHash": "65512c779e4d87405f421574b3804a9b",
+  "parametersHash": "259864bbb84e0941359ea9e4c0db04ac",
+  "environmentHash": null,
+  "flaky": false,
+  "muted": false,
+  "known": false,
+  "isRetry": false,
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "conduit.articles.spec.ts" },
+    { "name": "titlePath", "value": " > api > api\\articles.spec.ts" },
+    { "name": "host", "value": "DESKTOP-D3FL62O" },
+    { "name": "thread", "value": "pid-25276-worker-0" },
+    { "name": "parentSuite", "value": "api" },
+    { "name": "suite", "value": "api\\articles.spec.ts" }
+  ],
+  "groupedLabels": {
+    "language": ["javascript"],
+    "framework": ["playwright"],
+    "package": ["conduit.articles.spec.ts"],
+    "titlePath": [" > api > api\\articles.spec.ts"],
+    "host": ["DESKTOP-D3FL62O"],
+    "thread": ["pid-25276-worker-0"],
+    "parentSuite": ["api"],
+    "suite": ["api\\articles.spec.ts"]
+  },
+  "parameters": [
+    { "name": "Project", "value": "api", "hidden": false, "excluded": false, "masked": false }
+  ],
+  "links": [],
+  "steps": [
+    {
+      "stepId": "fc607e8298f15a53ed1cc76c56202d6b",
+      "name": "Before Hooks",
+      "status": "passed",
+      "steps": [
+        {
+          "stepId": "075105367fa8507a5879c1c0f6b0e3b6",
+          "name": "Fixture \"request\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "af4ed0748938719a81f42f96a5e6f895",
+              "name": "Create request context",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463341762,
+              "stop": 1798463341763,
+              "duration": 1,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1798463341761,
+          "stop": 1798463341765,
+          "duration": 4,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        }
+      ],
+      "parameters": [],
+      "start": 1798463341759,
+      "stop": 1798463341765,
+      "duration": 6,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "a5cadec59447e88c1039e434c10cfcb2",
+      "name": "GET",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463341766,
+      "stop": 1798463341900,
+      "duration": 134,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "12b17ba64c4ac8d70ef067079f91b53a",
+      "name": "Expect \"toBe\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463341901,
+      "stop": 1798463341911,
+      "duration": 10,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "63e8d208f1a4fd02317746f7fd0b22b4",
+      "name": "After Hooks",
+      "status": "passed",
+      "steps": [
+        {
+          "stepId": "ab3e088a3b3527207a5bca3039da1084",
+          "name": "Fixture \"request\"",
+          "status": "passed",
+          "steps": [],
+          "parameters": [],
+          "start": 1798463341903,
+          "stop": 1798463341932,
+          "duration": 29,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        }
+      ],
+      "parameters": [],
+      "start": 1798463341903,
+      "stop": 1798463341934,
+      "duration": 31,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    }
+  ],
+  "error": {},
+  "testCase": {
+    "id": "65512c779e4d87405f421574b3804a9b",
+    "externalId": "77f9e511fa57f1fae05d96b5ed76d29e",
+    "name": "API-12 | Get non-existent article",
+    "fullName": "api/articles.spec.ts › API-12 | Get non-existent article"
+  },
+  "environment": "default",
+  "setup": [],
+  "teardown": [],
+  "history": [],
+  "retries": [],
+  "breadcrumbs": [["api", "api\\articles.spec.ts"]],
+  "retry": false,
+  "titlePath": ["conduit", "articles.spec.ts"],
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "attachments": [],
+  "order": 7,
+  "categories": []
+}

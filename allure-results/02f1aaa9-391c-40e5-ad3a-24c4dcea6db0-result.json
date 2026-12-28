@@ -1,0 +1,340 @@
+{
+  "uuid": "02f1aaa9-391c-40e5-ad3a-24c4dcea6db0",
+  "name": "UI-10 | Article with special characters title opens",
+  "historyId": "e4992da0cc3fe9129755a0e2f22ad7a3:6d2c2bbdaff7c1375d648e416be0df72",
+  "status": "passed",
+  "statusDetails": {
+    "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: getByRole('heading', { level: 1 })\nExpected: \"$$$$$$$$$$\"\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toHaveText\" getByRole('heading', { level: 1 }) with timeout 5000ms\n  - waiting for getByRole('heading', { level: 1 })\n",
+    "trace": "  84 |   await articlePage.open(article.slug);\n  85 |\n> 86 |   await expect(articlePage.title).toHaveText(title);\n     |                                   ^\n  87 | });\n  88 |\n\nError: expect(locator).toHaveText(expected) failed\n\nLocator: getByRole('heading', { level: 1 })\nExpected: \"$$$$$$$$$$\"\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toHaveText\" getByRole('heading', { level: 1 }) with timeout 5000ms\n  - waiting for getByRole('heading', { level: 1 })\n\n    at D:\\!!!work\\Conduit\\tests\\ui\\articles.spec.ts:86:35"
+  },
+  "stage": "finished",
+  "steps": [
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create context",
+              "start": 1798464938824,
+              "uuid": "67d10612-9c7a-440e-93fd-66e877bd71eb",
+              "stop": 1798464938830
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"context\"",
+          "start": 1798464938824,
+          "uuid": "288129ec-3e21-49c0-8e1a-e3fe9e3eada2",
+          "stop": 1798464938832
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create page",
+              "start": 1798464938833,
+              "uuid": "3b08f1fe-734f-4e8d-8b8a-e8a27ada3351",
+              "stop": 1798464938890
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"page\"",
+          "start": 1798464938832,
+          "uuid": "a561bc4a-1716-4ade-b59d-0d103b8e3349",
+          "stop": 1798464938891
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create request context",
+              "start": 1798464938891,
+              "uuid": "adfa6a2c-e9cc-47ec-bf49-068f148477df",
+              "stop": 1798464938892
+            },
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "POST",
+              "start": 1798464938893,
+              "uuid": "660a5df0-64e5-4b94-b369-9cdc26f33130",
+              "stop": 1798464939032
+            },
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Expect \"toBe\"",
+              "start": 1798464939032,
+              "uuid": "4da32e20-1400-4ff1-a230-c6a85c4003ad",
+              "stop": 1798464939032
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"user\"",
+          "start": 1798464938891,
+          "uuid": "b0e5915d-7543-4bdf-94c2-86f841471e1a",
+          "stop": 1798464939081
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"authPage\"",
+          "start": 1798464939081,
+          "uuid": "5762b83d-fc44-458f-94d1-ac0087f872e6",
+          "stop": 1798464939084
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create request context",
+              "start": 1798464939085,
+              "uuid": "f12ab2ec-3a24-433b-a36f-aacbbafe0395",
+              "stop": 1798464939085
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"authRequest\"",
+          "start": 1798464939084,
+          "uuid": "60b727e3-a6e5-4ae8-8641-d39f64af31ca",
+          "stop": 1798464939086
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "Before Hooks",
+      "start": 1798464938823,
+      "uuid": "9f2cbc98-7984-41f5-97b0-c81624b153f7",
+      "stop": 1798464939086
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464939088,
+      "name": "POST",
+      "uuid": "2bf36d65-88f3-498b-9991-cce4e0ad8766",
+      "stop": 1798464939239
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464939240,
+      "name": "Expect \"toBe\"",
+      "uuid": "9e79909e-7d85-47e6-9364-c0bc994d3e96",
+      "stop": 1798464939233
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464939243,
+      "name": "Navigate",
+      "uuid": "688b2965-7f00-497d-b783-179204ae2034",
+      "stop": 1798464939575
+    },
+    {
+      "status": "failed",
+      "statusDetails": {
+        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: getByRole('heading', { level: 1 })\nExpected: \"$$$$$$$$$$\"\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toHaveText\" getByRole('heading', { level: 1 }) with timeout 5000ms\n  - waiting for getByRole('heading', { level: 1 })\n",
+        "trace": "  84 |   await articlePage.open(article.slug);\n  85 |\n> 86 |   await expect(articlePage.title).toHaveText(title);\n     |                                   ^\n  87 | });\n  88 |\n\nError: expect(locator).toHaveText(expected) failed\n\nLocator: getByRole('heading', { level: 1 })\nExpected: \"$$$$$$$$$$\"\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toHaveText\" getByRole('heading', { level: 1 }) with timeout 5000ms\n  - waiting for getByRole('heading', { level: 1 })\n\n    at D:\\!!!work\\Conduit\\tests\\ui\\articles.spec.ts:86:35"
+      },
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1798464939577,
+      "name": "Expect \"toHaveText\"",
+      "uuid": "74056398-83ba-4616-baa2-6c3f3bb3cdb9",
+      "stop": 1798464944597
+    },
+    {
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [
+        {
+          "name": "error-context",
+          "source": "7005fe00-2606-4a47-80bc-a44e921f5d3a-attachment.md",
+          "type": "text/markdown"
+        }
+      ],
+      "parameters": [],
+      "start": 1798464944725,
+      "name": "error-context",
+      "stop": 1798464944725
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"authRequest\"",
+          "start": 1798464944599,
+          "uuid": "531b9f7e-fedd-492f-a9a5-af59b29a3ce3",
+          "stop": 1798464944605
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"authPage\"",
+          "start": 1798464944606,
+          "uuid": "4a9fba13-b39a-4c9c-b09b-62d054d20c64",
+          "stop": 1798464944606
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"user\"",
+          "start": 1798464944606,
+          "uuid": "dd355d8b-2859-46d3-8bab-c0174d274042",
+          "stop": 1798464944606
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"page\"",
+          "start": 1798464944606,
+          "uuid": "28254ab8-a33f-4214-bd12-c2d2deeda4f4",
+          "stop": 1798464944606
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Close context",
+              "start": 1798464944659,
+              "uuid": "cb58370f-4109-46be-a18d-4a0f2e62ddaa",
+              "stop": 1798464944667
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"context\"",
+          "start": 1798464944606,
+          "uuid": "e6809aa9-4e6a-497a-bbe3-2cf206b6a668",
+          "stop": 1798464944668
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "After Hooks",
+      "start": 1798464944598,
+      "uuid": "eb6967b2-0630-460d-842c-65d9edb27dc6",
+      "stop": 1798464944676
+    }
+  ],
+  "attachments": [
+    {
+      "name": "stdout",
+      "source": "48d9720d-7ced-412b-8244-f2dc953081e1-attachment.txt",
+      "type": "text/plain"
+    }
+  ],
+  "parameters": [{ "name": "Project", "value": "ui" }],
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "conduit.articles.spec.ts" },
+    { "name": "_fallbackTestCaseId", "value": "b883769af43ef51bfa3cddaa537ea84f" },
+    { "name": "titlePath", "value": " > ui > ui\\articles.spec.ts" },
+    { "name": "host", "value": "DESKTOP-D3FL62O" },
+    { "name": "thread", "value": "pid-28952-worker-0" },
+    { "name": "parentSuite", "value": "ui" },
+    { "name": "suite", "value": "ui\\articles.spec.ts" }
+  ],
+  "links": [],
+  "start": 1798464938822,
+  "testCaseId": "e4992da0cc3fe9129755a0e2f22ad7a3",
+  "fullName": "ui/articles.spec.ts › UI-10 | Article with special characters title opens",
+  "titlePath": ["conduit", "articles.spec.ts"],
+  "stop": 1798464944664
+}

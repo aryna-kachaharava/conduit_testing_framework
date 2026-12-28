@@ -1,0 +1,272 @@
+{
+  "id": "31c14441c0ab93a9fb8ffe9bb4987707",
+  "name": "API-11 | Update another user's article",
+  "start": 1798463341233,
+  "stop": 1798463341741,
+  "duration": 508,
+  "status": "passed",
+  "fullName": "api/articles.spec.ts › API-11 | Update another user's article",
+  "retryHash": "1952a4f3646772815115f01d20c6150b.259864bbb84e0941359ea9e4c0db04ac",
+  "testCaseHash": "1952a4f3646772815115f01d20c6150b",
+  "parametersHash": "259864bbb84e0941359ea9e4c0db04ac",
+  "environmentHash": null,
+  "flaky": false,
+  "muted": false,
+  "known": false,
+  "isRetry": false,
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "conduit.articles.spec.ts" },
+    { "name": "titlePath", "value": " > api > api\\articles.spec.ts" },
+    { "name": "host", "value": "DESKTOP-D3FL62O" },
+    { "name": "thread", "value": "pid-25276-worker-0" },
+    { "name": "parentSuite", "value": "api" },
+    { "name": "suite", "value": "api\\articles.spec.ts" }
+  ],
+  "groupedLabels": {
+    "language": ["javascript"],
+    "framework": ["playwright"],
+    "package": ["conduit.articles.spec.ts"],
+    "titlePath": [" > api > api\\articles.spec.ts"],
+    "host": ["DESKTOP-D3FL62O"],
+    "thread": ["pid-25276-worker-0"],
+    "parentSuite": ["api"],
+    "suite": ["api\\articles.spec.ts"]
+  },
+  "parameters": [
+    { "name": "Project", "value": "api", "hidden": false, "excluded": false, "masked": false }
+  ],
+  "links": [],
+  "steps": [
+    {
+      "stepId": "db483ecb4e766e862983b7d233c0f079",
+      "name": "Before Hooks",
+      "status": "passed",
+      "steps": [
+        {
+          "stepId": "85e0a89c68c51d8b9ee10dd2351134f3",
+          "name": "Fixture \"request\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "60eaed0ba1279fe66bf8b4a72e40d47c",
+              "name": "Create request context",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463341236,
+              "stop": 1798463341238,
+              "duration": 2,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1798463341236,
+          "stop": 1798463341241,
+          "duration": 5,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "3e6c5ce431fc80ed00f2a010a317754a",
+          "name": "Fixture \"user\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "f53a1692987658f67571017fc444de0a",
+              "name": "Create request context",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463341241,
+              "stop": 1798463341243,
+              "duration": 2,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            },
+            {
+              "stepId": "aa02aa08316bd225a5a10ffb1a1536c2",
+              "name": "POST",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463341247,
+              "stop": 1798463341397,
+              "duration": 150,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            },
+            {
+              "stepId": "30ed5946ee0f7dcc08d08f7ccd4c0cc5",
+              "name": "Expect \"toBe\"",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463341398,
+              "stop": 1798463341398,
+              "duration": 0,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1798463341241,
+          "stop": 1798463341424,
+          "duration": 183,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "1e30e29007f60cfcd50fa79c81ca3d32",
+          "name": "Fixture \"authRequest\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "a1ba0cf8baafad9cb382f0991e88f427",
+              "name": "Create request context",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463341425,
+              "stop": 1798463341426,
+              "duration": 1,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1798463341424,
+          "stop": 1798463341430,
+          "duration": 6,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        }
+      ],
+      "parameters": [],
+      "start": 1798463341234,
+      "stop": 1798463341430,
+      "duration": 196,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "d34f6438b61064e4d34f068eb01e2ea9",
+      "name": "GET",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463341432,
+      "stop": 1798463341565,
+      "duration": 133,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "c45c417a37f5c83f2c8dfacf1e1648c0",
+      "name": "Expect \"toBe\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463341566,
+      "stop": 1798463341575,
+      "duration": 9,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "7d8f4ab1e635b0ea30a486c40f3b9de1",
+      "name": "PUT",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463341568,
+      "stop": 1798463341706,
+      "duration": 138,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "e438eee5dcfacb197c9a59f0b55d4d75",
+      "name": "Expect \"toBe\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463341707,
+      "stop": 1798463341716,
+      "duration": 9,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "e81620627ed99eed9525ad0e9ee436ef",
+      "name": "After Hooks",
+      "status": "passed",
+      "steps": [
+        {
+          "stepId": "c1d0ebb8141136df121e753806ca68c9",
+          "name": "Fixture \"authRequest\"",
+          "status": "passed",
+          "steps": [],
+          "parameters": [],
+          "start": 1798463341708,
+          "stop": 1798463341741,
+          "duration": 33,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "fc5c877033f1f995ecf1df09321da2b1",
+          "name": "Fixture \"user\"",
+          "status": "passed",
+          "steps": [],
+          "parameters": [],
+          "start": 1798463341741,
+          "stop": 1798463341741,
+          "duration": 0,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "0a6a6f04974f3dfbc35c6135e9551124",
+          "name": "Fixture \"request\"",
+          "status": "passed",
+          "steps": [],
+          "parameters": [],
+          "start": 1798463341741,
+          "stop": 1798463341745,
+          "duration": 4,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        }
+      ],
+      "parameters": [],
+      "start": 1798463341707,
+      "stop": 1798463341746,
+      "duration": 39,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    }
+  ],
+  "error": {},
+  "testCase": {
+    "id": "1952a4f3646772815115f01d20c6150b",
+    "externalId": "d6625b274dfdee5ecbf862b708aa9c76",
+    "name": "API-11 | Update another user's article",
+    "fullName": "api/articles.spec.ts › API-11 | Update another user's article"
+  },
+  "environment": "default",
+  "setup": [],
+  "teardown": [],
+  "history": [],
+  "retries": [],
+  "breadcrumbs": [["api", "api\\articles.spec.ts"]],
+  "retry": false,
+  "titlePath": ["conduit", "articles.spec.ts"],
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "attachments": [],
+  "order": 6,
+  "categories": []
+}

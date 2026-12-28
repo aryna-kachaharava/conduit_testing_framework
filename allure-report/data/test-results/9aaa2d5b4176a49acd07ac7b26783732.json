@@ -1,0 +1,345 @@
+{
+  "id": "9aaa2d5b4176a49acd07ac7b26783732",
+  "name": "UI-03\t| UI-03\tUser logout",
+  "start": 1798463367597,
+  "stop": 1798463369086,
+  "duration": 1489,
+  "status": "passed",
+  "fullName": "ui/auth.spec.ts › UI-03\t| UI-03\tUser logout",
+  "retryHash": "98713e4a8f6d1e1cdd746b9a39518833.6d2c2bbdaff7c1375d648e416be0df72",
+  "testCaseHash": "98713e4a8f6d1e1cdd746b9a39518833",
+  "parametersHash": "6d2c2bbdaff7c1375d648e416be0df72",
+  "environmentHash": null,
+  "flaky": false,
+  "muted": false,
+  "known": false,
+  "isRetry": false,
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "conduit.auth.spec.ts" },
+    { "name": "titlePath", "value": " > ui > ui\\auth.spec.ts" },
+    { "name": "host", "value": "DESKTOP-D3FL62O" },
+    { "name": "thread", "value": "pid-25276-worker-0" },
+    { "name": "parentSuite", "value": "ui" },
+    { "name": "suite", "value": "ui\\auth.spec.ts" }
+  ],
+  "groupedLabels": {
+    "language": ["javascript"],
+    "framework": ["playwright"],
+    "package": ["conduit.auth.spec.ts"],
+    "titlePath": [" > ui > ui\\auth.spec.ts"],
+    "host": ["DESKTOP-D3FL62O"],
+    "thread": ["pid-25276-worker-0"],
+    "parentSuite": ["ui"],
+    "suite": ["ui\\auth.spec.ts"]
+  },
+  "parameters": [
+    { "name": "Project", "value": "ui", "hidden": false, "excluded": false, "masked": false }
+  ],
+  "links": [],
+  "steps": [
+    {
+      "stepId": "d914503ed2e6895dbd3f7d952b6cebea",
+      "name": "Before Hooks",
+      "status": "passed",
+      "steps": [
+        {
+          "stepId": "8e4725b0b3e31283f8a215f9b237c6c4",
+          "name": "Fixture \"context\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "6976c2480dde77e5092809fc58988fbf",
+              "name": "Create context",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463367603,
+              "stop": 1798463367617,
+              "duration": 14,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1798463367602,
+          "stop": 1798463367624,
+          "duration": 22,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "ed06cf4b7a0a806b56a3387121777161",
+          "name": "Fixture \"page\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "39b1ca4a4c57d535b73b215184116d5c",
+              "name": "Create page",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463367625,
+              "stop": 1798463367737,
+              "duration": 112,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1798463367624,
+          "stop": 1798463367737,
+          "duration": 113,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "5adc581b0babb8af2aeb54b2ef251f91",
+          "name": "Fixture \"user\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "3e566b6b5982ab424af29698b0ebd191",
+              "name": "Create request context",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463367739,
+              "stop": 1798463367740,
+              "duration": 1,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            },
+            {
+              "stepId": "f758e8b59b073d040258ffc88c1c1d3e",
+              "name": "POST",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463367742,
+              "stop": 1798463367897,
+              "duration": 155,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            },
+            {
+              "stepId": "42b52c6f658be82d836216528cf7c34f",
+              "name": "Expect \"toBe\"",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463367898,
+              "stop": 1798463367898,
+              "duration": 0,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1798463367738,
+          "stop": 1798463367965,
+          "duration": 227,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        }
+      ],
+      "parameters": [],
+      "start": 1798463367600,
+      "stop": 1798463367965,
+      "duration": 365,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "f003944e588159405a9b01d1d26de2aa",
+      "name": "Navigate",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463367966,
+      "stop": 1798463368497,
+      "duration": 531,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "05e9c5d838d5b39079bf27898f85f47f",
+      "name": "Fill \"qa_zydcfpjpxp@qa.com\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463368499,
+      "stop": 1798463368538,
+      "duration": 39,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "19cbd1b540722afc74888b15567677ca",
+      "name": "Fill \"23frJlrm_4ub\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463368538,
+      "stop": 1798463368555,
+      "duration": 17,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "fb14b0120baaf4ff9c29db7b751344df",
+      "name": "Click",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463368555,
+      "stop": 1798463368592,
+      "duration": 37,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "4032a516148da360bae9e6e7b61b797e",
+      "name": "Expect \"toBeVisible\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463368592,
+      "stop": 1798463368811,
+      "duration": 219,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "23dca52b4a72541560357cf5dce7faa9",
+      "name": "Click",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463368812,
+      "stop": 1798463368854,
+      "duration": 42,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "d4d44c75d040267faffe089252c417a1",
+      "name": "Click",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463368855,
+      "stop": 1798463369007,
+      "duration": 152,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "b7c25263a959625660af0bdf30cb2c83",
+      "name": "Expect \"toBeVisible\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463369007,
+      "stop": 1798463369014,
+      "duration": 7,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "3f261efc83dbcf2c17221e9fd02c5604",
+      "name": "Expect \"toBeHidden\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1798463369014,
+      "stop": 1798463369021,
+      "duration": 7,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "fc0f22fdc271b375446373820baaa3fc",
+      "name": "After Hooks",
+      "status": "passed",
+      "steps": [
+        {
+          "stepId": "6adfccc7f9c075ee8cf2753f67fd7aa6",
+          "name": "Fixture \"user\"",
+          "status": "passed",
+          "steps": [],
+          "parameters": [],
+          "start": 1798463369021,
+          "stop": 1798463369021,
+          "duration": 0,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "cd7bec6968c5964a710369ba026d25f9",
+          "name": "Fixture \"page\"",
+          "status": "passed",
+          "steps": [],
+          "parameters": [],
+          "start": 1798463369021,
+          "stop": 1798463369021,
+          "duration": 0,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "bfb2f9f528501b5ef2f725f79befb8aa",
+          "name": "Fixture \"context\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "47478650e0d9f7d10eb7266eaacb9cd8",
+              "name": "Close context",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1798463369086,
+              "stop": 1798463369091,
+              "duration": 5,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1798463369021,
+          "stop": 1798463369092,
+          "duration": 71,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        }
+      ],
+      "parameters": [],
+      "start": 1798463369021,
+      "stop": 1798463369094,
+      "duration": 73,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    }
+  ],
+  "error": {},
+  "testCase": {
+    "id": "98713e4a8f6d1e1cdd746b9a39518833",
+    "externalId": "ebce92ff0532073d40faf45859fe579c",
+    "name": "UI-03\t| UI-03\tUser logout",
+    "fullName": "ui/auth.spec.ts › UI-03\t| UI-03\tUser logout"
+  },
+  "environment": "default",
+  "setup": [],
+  "teardown": [],
+  "history": [],
+  "retries": [],
+  "breadcrumbs": [["ui", "ui\\auth.spec.ts"]],
+  "retry": false,
+  "titlePath": ["conduit", "auth.spec.ts"],
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "attachments": [],
+  "order": 21,
+  "categories": []
+}
