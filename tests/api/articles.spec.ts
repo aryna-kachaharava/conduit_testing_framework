@@ -3,6 +3,7 @@ import { test, expect } from '../../fixtures/auth';
 import { newArticle } from '../../utils/article';
 import { faker } from '@faker-js/faker';
 import { errorSchema } from '../../schemas/user';
+import { articleSchema } from '../../schemas/article';
 
 test('API-05 | Create article', async ({ authRequest, user }) => {
   const article = newArticle();
@@ -10,8 +11,8 @@ test('API-05 | Create article', async ({ authRequest, user }) => {
   const response = await authRequest.post('articles', { data: { article } });
 
   expect(response.status()).toBe(201);
-  const body = await response.json();
-  expect(body.article.slug).toBeTruthy();
+  const body = articleSchema.parse(await response.json());
+
   expect(body.article.author.username).toBe(user.username);
   expect(body.article.title).toBe(article.title);
   expect(body.article.description).toBe(article.description);
@@ -30,8 +31,8 @@ test('API-06 | Update own article', async ({ authRequest, user }) => {
   });
 
   expect(response.status()).toBe(200);
-  const body = await response.json();
-  expect(body.article.slug).toBeTruthy();
+  const body = articleSchema.parse(await response.json());
+
   expect(body.article.author.username).toBe(user.username);
   expect(body.article.title).toBe(newTitle);
   expect(body.article.description).toBe(article.description);

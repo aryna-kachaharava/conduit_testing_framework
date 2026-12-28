@@ -43,3 +43,19 @@
 - **Severity:** Critical
 - **Priority:** P1
 - **Workaround in tests:** `workers: 1` in `playwright.config.ts`.
+
+---
+
+## BUG-04. Double-clicking "Publish Article" sends two requests
+
+- **Environment:** `https://demo.realworld.show`, Chromium (Playwright), Windows. Found on 2026-12-28.
+- **Steps:**
+  1. Log in and open `New Article`.
+  2. Fill in title, description and body.
+  3. Double-click `Publish Article` while the server has not yet responded.
+- **Expected Result:**
+  Exactly one `POST /api/articles` request is sent.
+- **Actual Result:**
+  Two `POST /api/articles` requests are sent.
+- **Priority:** P2
+- **Automated test:** MOCK-03 (marked with `test.fail`)

@@ -43,7 +43,7 @@ test('UI-06 | Delete own article', async ({ authPage, authRequest }) => {
   await expect(authPage).toHaveURL('/');
 
   const response = await authRequest.get(`articles/${article.slug}`);
-  await expect(response.status()).toBe(404);
+  expect(response.status()).toBe(404);
 });
 
 test('UI-07 | Add and delete comment', async ({ authPage, authRequest }) => {
