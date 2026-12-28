@@ -3,6 +3,7 @@ import { EditorPage } from '../../pages/EditorPage';
 import { ArticlePage } from '../../pages/ArticlePage';
 import { newArticle } from '../../utils/article';
 import { createArticle } from '../../api/articles';
+import { faker } from '@faker-js/faker';
 
 test('UI-04 | Create article', async ({ authPage }) => {
   const article = newArticle();
@@ -31,4 +32,30 @@ test('UI-05 | Edit own article', async ({ authPage, authRequest }) => {
   await editorPage.publishButton.click();
 
   await expect(articlePage.title).toBeVisible();
+});
+
+test('UI-06 | Delete own article', async ({ authPage, authRequest }) => {
+  const article = await createArticle(authRequest);
+  const articlePage = new ArticlePage(authPage);
+
+  await articlePage.open(article.slug);
+  await articlePage.deleteButton.click();
+  await expect(authPage).toHaveURL('/');
+
+  const response = await authRequest.get(`articles/${article.slug}`);
+  await expect(response.status()).toBe(404);
+});
+
+test('UI-07 | Add and delete comment', async ({ authPage, authRequest }) => {
+  const article = await createArticle(authRequest);
+  const articlePage = new ArticlePage(authPage);
+
+  await articlePage.open(article.slug);
+    const comment = faker.lorem.sentence();
+    await articlePage.commentInput.fill(comment);
+    await articlePage.postCommentButton.click();
+    await expect(articlePage.comments).toContainText(comment);
+    
+    await articlePage.deleteCommentButton.click();
+    await expect(articlePage.comments).toHaveCount(0);
 });
